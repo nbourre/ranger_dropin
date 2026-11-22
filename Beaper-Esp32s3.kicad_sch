@@ -13593,7 +13593,7 @@
 		)
 		(uuid "4ce7a65c-aa0f-49d1-8a90-11232896b39e")
 	)
-	(text "Makeblock RGB light sensor panel (PRGB): 5 V data buffer, KEY divider, GND supports"
+	(text "Makeblock RGB light sensor panel (PRGB): 5 V data buffer, KEY = V-BAT -> Q9 (active low), A2/A3 5 V -> 2.63 V dividers, GND supports"
 		(exclude_from_sim no)
 		(at 43.18 342.9 0)
 		(effects
@@ -13672,6 +13672,17 @@
 		)
 		(uuid "6e9e77ea-9848-448b-b4a4-cfa201d74bb1")
 	)
+	(text "Pull-downs R57-R62: keep U2 inputs low while the ESP32 is in reset / flashing\n(GPIO15-18 have no internal pull at reset; motors and servos must not move)."
+		(exclude_from_sim no)
+		(at 25.4 285.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "91549699-ff57-4507-840e-1f9f04ca9139")
+	)
 	(text "Optional digital output/\nservo headers (5V).\n(See note 3.)"
 		(exclude_from_sim no)
 		(at 159.512 155.194 0)
@@ -13749,7 +13760,7 @@
 		)
 		(uuid "c10614ee-4912-4c0a-90f1-98a57f7c66db")
 	)
-	(text "Battery voltage monitor (VCC / 2.96)"
+	(text "Battery voltage monitor (VCC / 3.56, max 10.3 V)"
 		(exclude_from_sim no)
 		(at 454.66 264.16 0)
 		(effects
@@ -19925,6 +19936,16 @@
 		)
 		(uuid "fdb43e02-a164-41df-9f84-b842c2b3ead5")
 	)
+	(label "D5"
+		(at 38.1 266.7 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0069232d-4b47-472d-bbc5-9098593b08ee")
+	)
 	(label "MOTOR_STBY"
 		(at 233.68 207.01 0)
 		(effects
@@ -19945,6 +19966,16 @@
 		)
 		(uuid "0324f267-9044-48e4-997b-90d5e78791ae")
 	)
+	(label "A2"
+		(at 138.43 407.67 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "034b3f18-4322-497d-bd69-e8793b5eb754")
+	)
 	(label "M1A"
 		(at 335.28 210.82 0)
 		(effects
@@ -19955,7 +19986,7 @@
 		)
 		(uuid "044134b3-555a-4627-88eb-bd927125c31c")
 	)
-	(label "PA_S2"
+	(label "D7"
 		(at 46.99 45.72 180)
 		(effects
 			(font
@@ -19995,7 +20026,7 @@
 		)
 		(uuid "097746e3-77a4-4fbf-9935-6dfac5335428")
 	)
-	(label "A3"
+	(label "A3_PANEL"
 		(at 111.76 381 180)
 		(effects
 			(font
@@ -20015,7 +20046,7 @@
 		)
 		(uuid "141e2c41-63a9-4b3a-99e8-57f7979e9c2d")
 	)
-	(label "ENC2B"
+	(label "PB_S1"
 		(at 74.93 40.64 0)
 		(effects
 			(font
@@ -20055,6 +20086,16 @@
 		)
 		(uuid "1a79ac69-efc8-479f-8156-bd89329d30a9")
 	)
+	(label "D7"
+		(at 53.34 266.7 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1b674165-2219-4889-ab06-9d9a10d1fe73")
+	)
 	(label "M2A_D"
 		(at 284.48 266.7 0)
 		(effects
@@ -20074,6 +20115,16 @@
 			(justify right bottom)
 		)
 		(uuid "210c0e57-6f0b-4b79-be23-d3ba9b66bf31")
+	)
+	(label "A2"
+		(at 130.81 415.29 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "213c1e05-80aa-4148-8f05-bb7f58761cba")
 	)
 	(label "EXT_SCL"
 		(at 365.76 294.64 180)
@@ -20235,7 +20286,7 @@
 		)
 		(uuid "342b00f0-8b3c-48c6-bf72-a9273cd59ff2")
 	)
-	(label "D7"
+	(label "ENC2A"
 		(at 74.93 71.12 0)
 		(effects
 			(font
@@ -20305,6 +20356,16 @@
 		)
 		(uuid "4da19ea3-6247-43b6-b0bc-7540b3206dd1")
 	)
+	(label "KEY_G"
+		(at 138.43 360.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4e9d8242-9acc-4a5a-b173-ab058cfb0b17")
+	)
 	(label "A4/SDA"
 		(at 38.1 304.8 180)
 		(effects
@@ -20335,7 +20396,7 @@
 		)
 		(uuid "50b90a27-dd1d-4936-971c-fdc2405e664b")
 	)
-	(label "ENC1B"
+	(label "PA_S1"
 		(at 74.93 45.72 0)
 		(effects
 			(font
@@ -20345,7 +20406,7 @@
 		)
 		(uuid "5100edf5-78f5-4988-a61b-b399d404d37a")
 	)
-	(label "KEY_GPIO"
+	(label "D9"
 		(at 46.99 76.2 180)
 		(effects
 			(font
@@ -20445,7 +20506,7 @@
 		)
 		(uuid "5b23a5ef-7e8a-4f8d-ab6b-1af4244200b5")
 	)
-	(label "D8"
+	(label "ENC2B"
 		(at 74.93 68.58 0)
 		(effects
 			(font
@@ -20475,7 +20536,7 @@
 		)
 		(uuid "5f74a841-8152-4fd6-bc21-010013ce8030")
 	)
-	(label "A2"
+	(label "PA_S2"
 		(at 46.99 35.56 180)
 		(effects
 			(font
@@ -20484,6 +20545,26 @@
 			(justify right bottom)
 		)
 		(uuid "616d00fd-2503-4ecd-89b7-76ad2073016c")
+	)
+	(label "A3_PANEL"
+		(at 156.21 407.67 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6737b661-ee23-4680-b05a-8dae95fd004f")
+	)
+	(label "A6"
+		(at 60.96 266.7 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6b1e4501-c3e6-4194-a238-7fa341bcf5a6")
 	)
 	(label "RGB_BUF"
 		(at 83.82 383.54 0)
@@ -20505,6 +20586,16 @@
 		)
 		(uuid "6baba85d-5a97-4ccd-bb72-cfe7f1010a22")
 	)
+	(label "A3"
+		(at 163.83 407.67 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6bcc846b-00d7-49c5-a411-8bf6b704db03")
+	)
 	(label "D7"
 		(at 25.4 231.14 0)
 		(effects
@@ -20525,16 +20616,6 @@
 		)
 		(uuid "6fe4f6f1-2698-4e17-9744-225ec2775db2")
 	)
-	(label "PB_S2"
-		(at 74.93 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "70a729a2-c477-4e63-a923-b52f40ac39fe")
-	)
 	(label "FB"
 		(at 547.37 208.28 0)
 		(effects
@@ -20544,6 +20625,16 @@
 			(justify left bottom)
 		)
 		(uuid "71699f33-961f-4742-a1b3-76748105831d")
+	)
+	(label "A7"
+		(at 68.58 266.7 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7472b4a3-0861-49a6-91dd-9b2ef82e6855")
 	)
 	(label "M2_IN1"
 		(at 242.57 243.84 180)
@@ -20595,7 +20686,7 @@
 		)
 		(uuid "8494588a-a470-456a-92d0-1edf2c3b1e5e")
 	)
-	(label "ENC2A"
+	(label "PB_S2"
 		(at 74.93 43.18 0)
 		(effects
 			(font
@@ -20614,6 +20705,16 @@
 			(justify left bottom)
 		)
 		(uuid "8504ced7-f652-4085-92ae-24f421356f05")
+	)
+	(label "D8"
+		(at 74.93 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "861562f7-2a86-44c2-8b34-ce91401574f2")
 	)
 	(label "~{RST}"
 		(at 46.99 33.02 180)
@@ -20635,7 +20736,7 @@
 		)
 		(uuid "87962692-12d6-411d-8f04-9833d414bf87")
 	)
-	(label "PA_S1"
+	(label "A2"
 		(at 74.93 35.56 0)
 		(effects
 			(font
@@ -20695,6 +20796,26 @@
 		)
 		(uuid "8e3031cb-09a5-4898-b707-f542d07b44ba")
 	)
+	(label "A3"
+		(at 171.45 407.67 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "94a739a2-ec32-47a7-873b-b71ab739629a")
+	)
+	(label "A3"
+		(at 156.21 415.29 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9502145c-83fd-441a-9fca-b8fd62385e69")
+	)
 	(label "A5/SCL"
 		(at 38.1 327.66 180)
 		(effects
@@ -20735,6 +20856,16 @@
 		)
 		(uuid "9ea18497-6e1e-40b2-9488-5074192874eb")
 	)
+	(label "KEY_GPIO"
+		(at 153.67 355.6 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9f7140bc-c370-4760-9782-c2b2b6e22db9")
+	)
 	(label "PA_S1"
 		(at 127 304.8 180)
 		(effects
@@ -20745,7 +20876,7 @@
 		)
 		(uuid "a2ed6c2f-5701-4a5e-b227-f46e614c020b")
 	)
-	(label "D9"
+	(label "KEY_GPIO"
 		(at 74.93 50.8 0)
 		(effects
 			(font
@@ -20754,6 +20885,16 @@
 			(justify left bottom)
 		)
 		(uuid "a34cbb6d-f022-4c90-ac6d-fdfb4fe92795")
+	)
+	(label "A2_PANEL"
+		(at 130.81 407.67 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3a956e3-4343-4914-a73e-650719e3562d")
 	)
 	(label "M1_IN1"
 		(at 242.57 238.76 180)
@@ -20775,7 +20916,7 @@
 		)
 		(uuid "a66b2343-83fd-4e4b-b508-d31f06aa1a0c")
 	)
-	(label "KEY_GPIO"
+	(label "KEY_G"
 		(at 78.74 350.52 180)
 		(effects
 			(font
@@ -20794,6 +20935,16 @@
 			(justify left bottom)
 		)
 		(uuid "a95f1857-e999-4a73-a9ae-3c0ae09341a9")
+	)
+	(label "D6"
+		(at 45.72 266.7 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aa5b7f37-58c1-43d2-805b-8ea9f7588039")
 	)
 	(label "PB_S2_5V"
 		(at 257.81 327.66 0)
@@ -20815,7 +20966,17 @@
 		)
 		(uuid "addb45e5-d603-4f83-8085-1b977105e874")
 	)
-	(label "ENC1A"
+	(label "A2"
+		(at 146.05 407.67 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae15a2a0-64ed-4b9d-a1c6-3123e01b5dc3")
+	)
+	(label "ENC1B"
 		(at 74.93 48.26 0)
 		(effects
 			(font
@@ -20844,6 +21005,16 @@
 			(justify right bottom)
 		)
 		(uuid "bdb116e4-836a-4f0b-86f6-ec4bb0915fb6")
+	)
+	(label "RGB_3V3"
+		(at 74.93 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c22e1d79-017b-4fe4-be77-bd2faaa9b48e")
 	)
 	(label "VI2C"
 		(at 83.82 292.1 0)
@@ -20965,7 +21136,7 @@
 		)
 		(uuid "e20454bf-1339-4864-b3e2-5ddcad4a4acc")
 	)
-	(label "A2"
+	(label "A2_PANEL"
 		(at 111.76 378.46 180)
 		(effects
 			(font
@@ -20975,7 +21146,7 @@
 		)
 		(uuid "e2a0909c-8999-431d-a074-e8524a366542")
 	)
-	(label "RGB_3V3"
+	(label "ENC1A"
 		(at 74.93 66.04 0)
 		(effects
 			(font
@@ -20984,6 +21155,26 @@
 			(justify left bottom)
 		)
 		(uuid "e426fbc5-5481-4776-a61d-4cadffcecda5")
+	)
+	(label "D4"
+		(at 30.48 266.7 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e462c72c-41b6-4ea2-8847-dfa997960259")
+	)
+	(label "KEY_GPIO"
+		(at 146.05 355.6 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e5a6fdf8-24e0-4840-adbf-c478273589a9")
 	)
 	(label "M1_IN2"
 		(at 138.43 226.06 0)
@@ -21045,7 +21236,7 @@
 		)
 		(uuid "f01f8d85-f72f-41ae-9b4e-5fd2f8a84635")
 	)
-	(label "A3"
+	(label "A1"
 		(at 46.99 38.1 180)
 		(effects
 			(font
@@ -21064,16 +21255,6 @@
 			(justify left bottom)
 		)
 		(uuid "f134145a-efa9-4db4-88bf-dff611b68fec")
-	)
-	(label "PB_S1"
-		(at 74.93 30.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f27f2eb6-51bc-4335-93e5-f773a61cbf93")
 	)
 	(label "M1B_D"
 		(at 284.48 195.58 0)
@@ -21115,7 +21296,7 @@
 		)
 		(uuid "f98a5f2b-48ea-4f26-a99b-dc03ea11e302")
 	)
-	(label "A1"
+	(label "A3"
 		(at 74.93 38.1 0)
 		(effects
 			(font
@@ -23361,6 +23542,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 163.83 415.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "010629c9-6da8-4f4f-b156-af281d57a517")
+		(property "Reference" "#PWR147"
+			(at 163.83 421.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 163.957 419.684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 163.83 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 163.83 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab03b840-3305-4c1b-9652-d4f3f1ee544e")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR147")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 179.07 209.55 270)
 		(unit 1)
@@ -24043,6 +24301,83 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 68.58 274.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a1a507a-a9a9-4eef-a93a-df84c053a2bf")
+		(property "Reference" "#PWR142"
+			(at 68.58 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 68.707 278.714 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 68.58 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 68.58 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d3538c9-4b4a-4a2b-9bad-ab93eff84f4e")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR142")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 274.32 143.51 0)
 		(unit 1)
 		(body_style 1)
@@ -24113,6 +24448,83 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR061")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 60.96 274.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0b70c656-c470-4694-9544-2ae6dffcc573")
+		(property "Reference" "#PWR141"
+			(at 60.96 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 61.087 278.714 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e862453f-dc1b-4137-8c0d-09fce598605b")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR141")
 					(unit 1)
 				)
 			)
@@ -24275,6 +24687,83 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 45.72 274.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0cd7fa92-ba9b-4ac0-ad91-6d0ddfb9a6f6")
+		(property "Reference" "#PWR139"
+			(at 45.72 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 45.847 278.714 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bfd6c805-694f-4a46-af04-e2b7d8d3a8da")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR139")
 					(unit 1)
 				)
 			)
@@ -24645,6 +25134,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 146.05 415.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1078ce9a-f536-4e9f-a4e8-39a7b571e562")
+		(property "Reference" "#PWR146"
+			(at 146.05 421.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 146.177 419.684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 146.05 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "05746537-f824-4c4c-984e-d614ce75e495")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR146")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 96.52 111.76 0)
 		(unit 1)
@@ -24978,6 +25544,96 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 38.1 270.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "14c36418-aa0c-4726-9cf6-1377879d4ce5")
+		(property "Reference" "R58"
+			(at 36.068 270.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 38.1 270.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 38.1 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 38.1 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 38.1 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0625b41f-df54-42b0-8053-b8c5560c5203")
+		)
+		(pin "1"
+			(uuid "1096e0e1-83bb-480e-b5a3-95c0ec43bf4c")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R58")
 					(unit 1)
 				)
 			)
@@ -26325,6 +26981,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 30.48 270.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2496cc0b-fda9-45e4-9871-0ea2bde17284")
+		(property "Reference" "R57"
+			(at 28.448 270.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 30.48 270.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 30.48 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 30.48 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 30.48 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b6a69552-fdfa-449e-b519-ee115b1a300c")
+		)
+		(pin "1"
+			(uuid "8b85c421-c07e-4925-8300-ed42144a8283")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R57")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 523.24 257.81 0)
 		(mirror y)
@@ -26816,6 +27562,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 163.83 411.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2ba67c20-c9fe-4d8a-bce0-cf4139c26dca")
+		(property "Reference" "R67"
+			(at 161.798 411.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "30k"
+			(at 163.83 411.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 163.83 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 163.83 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22984"
+			(at 163.83 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1c61609c-c05b-464a-9df2-0f33036a0349")
+		)
+		(pin "1"
+			(uuid "46ce9605-7390-47ec-8f73-c59aead81623")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R67")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 523.24 267.97 0)
 		(mirror y)
@@ -27042,6 +27878,96 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR076")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 156.21 411.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "33fd4496-c647-42fd-bb75-02e7d7df9172")
+		(property "Reference" "R66"
+			(at 154.178 411.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "27k"
+			(at 156.21 411.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 156.21 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 156.21 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22967"
+			(at 156.21 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5abcda45-e4bf-45c5-abef-677b98c63a5e")
+		)
+		(pin "1"
+			(uuid "d6906703-83d9-4d86-a3d6-6131ec0afd7f")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R66")
 					(unit 1)
 				)
 			)
@@ -27286,6 +28212,83 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR096")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 30.48 274.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "367ff136-e9d1-45f4-9847-b0ad55a87436")
+		(property "Reference" "#PWR137"
+			(at 30.48 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 30.607 278.714 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 30.48 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33af4581-5757-4f1c-ae4f-0d1a5ee752e1")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR137")
 					(unit 1)
 				)
 			)
@@ -27840,6 +28843,96 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 60.96 270.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ce0de6f-b06a-4725-a1da-59cc85f0663f")
+		(property "Reference" "R61"
+			(at 58.928 270.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 60.96 270.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 60.96 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 60.96 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 60.96 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1cd8dfd0-91b7-4392-8fd9-d819d7ae51fd")
+		)
+		(pin "1"
+			(uuid "54b00ef5-7c05-4047-aec2-84c134fd27dc")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R61")
 					(unit 1)
 				)
 			)
@@ -29197,7 +30290,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "2.2k"
 			(at 157.48 300.99 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29240,7 +30333,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C4190"
 			(at 157.48 300.99 0)
 			(hide yes)
 			(show_name no)
@@ -30583,6 +31676,101 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:BSS138")
+		(at 143.51 360.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5f3b1dec-b6d7-4cf6-9522-46e06e09dc4d")
+		(property "Reference" "Q9"
+			(at 145.415 365.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BSS138"
+			(at 143.51 365.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 143.51 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
+			(at 143.51 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+			(at 143.51 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7420339"
+			(at 143.51 360.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "23b266c5-bddf-4eba-a218-592c36eb671e")
+		)
+		(pin "1"
+			(uuid "80a1b401-090c-40ad-97e7-e9d3dbd6f749")
+		)
+		(pin "3"
+			(uuid "ad056ca7-3685-4352-ad65-38446fce11d1")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "Q9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 347.98 246.38 90)
 		(unit 1)
@@ -31129,6 +32317,83 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 146.05 365.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "652b2c70-f1db-4bde-ae6d-4b561a8f15da")
+		(property "Reference" "#PWR143"
+			(at 146.05 372.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 146.177 370.154 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 146.05 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8464fcf6-1925-4caf-94e9-bbe13e24dce0")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR143")
 					(unit 1)
 				)
 			)
@@ -31829,6 +33094,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 68.58 270.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6edb65c7-ed9e-466d-8a1a-f9213640faa7")
+		(property "Reference" "R62"
+			(at 66.548 270.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 68.58 270.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 68.58 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 68.58 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 68.58 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1aaf0e8e-491b-454e-bf5d-cc646393c0e7")
+		)
+		(pin "1"
+			(uuid "faf72767-8d93-4506-a623-ed23829a16c5")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R62")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 167.64 299.72 0)
 		(unit 1)
@@ -32081,6 +33436,83 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 53.34 274.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "74443847-b04d-4b4d-bf7d-96755edf6350")
+		(property "Reference" "#PWR140"
+			(at 53.34 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 53.467 278.714 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 53.34 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0141152f-38be-44f9-afb5-22aab73c5134")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR140")
 					(unit 1)
 				)
 			)
@@ -32865,7 +34297,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "2.2k"
 			(at 251.46 300.99 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32908,7 +34340,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C4190"
 			(at 251.46 300.99 0)
 			(hide yes)
 			(show_name no)
@@ -33107,6 +34539,96 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 130.81 411.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "838cf81f-9de2-4272-933c-20a857f60f98")
+		(property "Reference" "R64"
+			(at 128.778 411.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "27k"
+			(at 130.81 411.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 130.81 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 130.81 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22967"
+			(at 130.81 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "81bbd799-6cb5-4f57-99dd-4dfe2991be6d")
+		)
+		(pin "1"
+			(uuid "d70675d1-07a6-4feb-bc0d-46d14fc25d52")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R64")
 					(unit 1)
 				)
 			)
@@ -34793,7 +36315,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "2.2k"
 			(at 345.44 322.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34836,7 +36358,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C4190"
 			(at 345.44 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -35447,6 +36969,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 38.1 274.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a32f3665-fa05-467f-8a4e-f89ae1599510")
+		(property "Reference" "#PWR138"
+			(at 38.1 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.227 278.714 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 38.1 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "748552e8-b66e-45d8-a098-0b50fe91ef3b")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR138")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 157.48 323.85 0)
 		(unit 1)
@@ -35467,7 +37066,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "2.2k"
 			(at 157.48 323.85 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35510,7 +37109,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C4190"
 			(at 157.48 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -35979,7 +37578,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "100k"
 			(at 87.63 354.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36022,7 +37621,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C25803"
 			(at 87.63 354.33 0)
 			(hide yes)
 			(show_name no)
@@ -36377,6 +37976,83 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "FB4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 138.43 415.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b156ea3c-5539-4e1e-b138-5eea48e47450")
+		(property "Reference" "#PWR145"
+			(at 138.43 421.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 138.557 419.684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 138.43 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 138.43 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7cf37356-bca4-4e02-865f-6c1157a4f6ae")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR145")
 					(unit 1)
 				)
 			)
@@ -37138,7 +38814,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "2.2k"
 			(at 345.44 299.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37181,7 +38857,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C4190"
 			(at 345.44 299.72 0)
 			(hide yes)
 			(show_name no)
@@ -38004,6 +39680,96 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 45.72 270.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bfcc2ca4-b0c7-4f7d-8acc-9b200803a32c")
+		(property "Reference" "R59"
+			(at 43.688 270.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 45.72 270.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 45.72 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 45.72 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 45.72 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1595d745-f213-4df9-9714-cbf4cdbed488")
+		)
+		(pin "1"
+			(uuid "3c84dadd-194a-4e0c-b638-1f35951af5e6")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R59")
 					(unit 1)
 				)
 			)
@@ -38904,6 +40670,83 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR0100")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 153.67 347.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c759fd99-b2bd-468e-8d42-00c3cc497be4")
+		(property "Reference" "#PWR144"
+			(at 153.67 351.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 153.67 344.424 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 347.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 347.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 153.67 347.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cce5834a-69c6-4c53-b22a-cd115b02cf0e")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR144")
 					(unit 1)
 				)
 			)
@@ -39857,6 +41700,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 53.34 270.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da5802e6-7e88-4490-99e5-53105ca77b1c")
+		(property "Reference" "R60"
+			(at 51.308 270.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 53.34 270.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 53.34 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 53.34 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 53.34 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9c47fa70-b0d7-4624-a6d5-3fe6479141bc")
+		)
+		(pin "1"
+			(uuid "09dca495-f162-470f-ae4d-937126e5111a")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 48.26 320.04 0)
 		(unit 1)
@@ -40546,7 +42479,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "2.2k"
 			(at 251.46 323.85 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40589,7 +42522,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C4190"
 			(at 251.46 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -40687,6 +42620,96 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR0124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 138.43 411.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e1e6084d-fa19-4cbf-a633-756e8669d709")
+		(property "Reference" "R65"
+			(at 136.398 411.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "30k"
+			(at 138.43 411.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 138.43 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 138.43 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22984"
+			(at 138.43 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "89461b78-5315-4a87-a165-f9a03571565e")
+		)
+		(pin "1"
+			(uuid "c20720c0-c30c-4931-a2c7-dfab0c1b11d7")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R65")
 					(unit 1)
 				)
 			)
@@ -40882,7 +42905,7 @@
 				)
 			)
 		)
-		(property "Value" "15k"
+		(property "Value" "100k"
 			(at 96.52 350.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40925,7 +42948,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22809"
+		(property "LCSC" "C25803"
 			(at 96.52 350.52 0)
 			(hide yes)
 			(show_name no)
@@ -41023,6 +43046,96 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR0119")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 153.67 351.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e6b384e8-fd14-4750-bba7-73b89ae6201e")
+		(property "Reference" "R63"
+			(at 151.638 351.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 153.67 351.79 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 153.67 351.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 351.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 153.67 351.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 153.67 351.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1e42ceac-ecf8-4d2e-acb7-2e256f654dc5")
+		)
+		(pin "1"
+			(uuid "653d643d-a4f7-48ba-a955-5e4535013e88")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R63")
 					(unit 1)
 				)
 			)
@@ -42137,6 +44250,83 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 171.45 415.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f5497a3e-668b-41d2-9e32-decb4a76f907")
+		(property "Reference" "#PWR148"
+			(at 171.45 421.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 171.577 419.684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 415.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6cc7151c-3947-4ee3-8745-7e13b7a01779")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR148")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 549.91 228.6 0)
 		(unit 1)
 		(body_style 1)
@@ -42297,6 +44487,98 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 146.05 411.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f56c26d4-e2ca-46cb-a27f-71972f274838")
+		(property "Reference" "C26"
+			(at 146.685 408.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 149.352 411.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 146.05 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 146.05 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 146.05 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d7f27708-b129-4c70-81ce-214946d355d8")
+		)
+		(pin "1"
+			(uuid "be8a84d9-41ab-422c-9c20-2ca6e3d7713d")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -42631,6 +44913,98 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 171.45 411.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f953de14-800f-4571-a043-e1b0f8f38798")
+		(property "Reference" "C27"
+			(at 172.085 408.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 174.752 411.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 171.45 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 171.45 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 171.45 411.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a1e83268-552a-455d-b37a-43a458eaff2d")
+		)
+		(pin "1"
+			(uuid "41ead688-6b2e-4043-a0d5-d536c66d9a58")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -43261,7 +45635,7 @@
 				)
 			)
 		)
-		(property "Value" "51k"
+		(property "Value" "39k"
 			(at 471.17 274.32 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43304,7 +45678,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23196"
+		(property "LCSC" "C23153"
 			(at 471.17 274.32 0)
 			(hide yes)
 			(show_name no)

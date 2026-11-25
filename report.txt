@@ -1,0 +1,158 @@
+Info: Traitement du symbole "C3:Capacitor_SMD:C_1206_3216Metric".
+Info: Traitement du symbole "C4:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "C5:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "C6:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "C7:Capacitor_SMD:CP_Elec_6.3x7.7".
+Info: Traitement du symbole "C8:Capacitor_SMD:CP_Elec_6.3x7.7".
+Info: Traitement du symbole "C9:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "C10:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "C11:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "C12:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "C13:Capacitor_SMD:C_1206_3216Metric".
+Info: Traitement du symbole "C14:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "C15:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "C16:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "C17:Capacitor_SMD:CP_Elec_6.3x7.7".
+Info: Traitement du symbole "C18:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "C19:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "C20:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "C21:Capacitor_SMD:C_1206_3216Metric".
+Info: Traitement du symbole "C22:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "C23:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "C24:Capacitor_SMD:C_0805_2012Metric".
+Info: Traitement du symbole "C25:Capacitor_SMD:C_0805_2012Metric".
+Info: Traitement du symbole "C26:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "C27:Capacitor_SMD:C_0402_1005Metric".
+Info: Traitement du symbole "D1:LED_SMD:LED_0603_1608Metric".
+Info: Traitement du symbole "D2:LED_SMD:LED_0603_1608Metric".
+Info: Traitement du symbole "D3:LED_SMD:LED_0603_1608Metric".
+Info: Traitement du symbole "D4:LED_SMD:LED_0603_1608Metric".
+Info: Traitement du symbole "D5:LED_SMD:LED_0603_1608Metric".
+Info: Traitement du symbole "D8:Diode_SMD:D_SMA".
+Info: Traitement du symbole "D10:Diode_SMD:D_SMA".
+Info: Traitement du symbole "D11:Diode_SMD:D_SMA".
+Info: Traitement du symbole "D12:Diode_SMD:D_SMA".
+Info: Traitement du symbole "D13:Diode_SMD:D_SMA".
+Info: Traitement du symbole "D14:Diode_SMD:D_SMA".
+Info: Traitement du symbole "D26:Diode_SMD:D_SMA".
+Info: Traitement du symbole "D27:Diode_SMD:D_SMA".
+Info: Traitement du symbole "F1:Fuse:Fuse_1206_3216Metric".
+Info: Traitement du symbole "F3:Fuse:Fuse_1206_3216Metric".
+Info: Traitement du symbole "F5:Fuse:Fuse_1206_3216Metric".
+Info: Traitement du symbole "F7:Fuse:Fuse_1206_3216Metric".
+Info: Traitement du symbole "F8:Fuse:Fuse_1206_3216Metric".
+Info: Traitement du symbole "F9:Fuse:Fuse_1206_3216Metric".
+Info: Traitement du symbole "FB1:Inductor_SMD:L_0603_1608Metric".
+Info: Traitement du symbole "FB2:Inductor_SMD:L_0603_1608Metric".
+Info: Traitement du symbole "FB3:Inductor_SMD:L_0603_1608Metric".
+Info: Traitement du symbole "FB4:Inductor_SMD:L_0603_1608Metric".
+Info: Traitement du symbole "H1:Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical".
+Info: Traitement du symbole "H2:".
+Info: Traitement du symbole "RN1:Resistor_SMD:R_Array_Convex_4x0603".
+Info: Traitement du symbole "H3:".
+Info: Traitement du symbole "RN2:Resistor_SMD:R_Array_Convex_4x0603".
+Info: Traitement du symbole "H4:Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical".
+Info: Traitement du symbole "H5:".
+Info: Traitement du symbole "SW1:Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010".
+Info: Traitement du symbole "H6:".
+Info: Traitement du symbole "U1:Package_SO:TI_SO-PowerPAD-8".
+Info: Traitement du symbole "H7:Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical".
+Info: Traitement du symbole "H8:Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical".
+Info: Traitement du symbole "J1:Connector_BarrelJack:BarrelJack_CUI_PJ-063AH_Horizontal".
+Info: Traitement du symbole "U2:Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm".
+Info: Traitement du symbole "U3:Package_SO:SSOP-24_5.3x8.2mm_P0.65mm".
+Info: Traitement du symbole "J3:Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical".
+Info: Traitement du symbole "J4:Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal".
+Info: Traitement du symbole "U4:Package_TO_SOT_SMD:SOT-23".
+Info: Traitement du symbole "U6:Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y".
+Info: Traitement du symbole "J5:Connector_RJ:RJ12_Amphenol_54601-x06_Horizontal".
+Info: Traitement du symbole "J6:Connector_RJ:RJ12_Amphenol_54601-x06_Horizontal".
+Info: Traitement du symbole "J7:Connector_RJ:RJ12_Amphenol_54601-x06_Horizontal".
+Info: Traitement du symbole "J8:Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal".
+Info: Traitement du symbole "U7:Package_TO_SOT_SMD:SOT-23-5".
+Info: Traitement du symbole "U8:Package_TO_SOT_SMD:TSOT-23-6".
+Info: Traitement du symbole "J9:Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical".
+Info: Traitement du symbole "J10:Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical_SMD_Pin1Right".
+Info: Traitement du symbole "J11:Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical".
+Info: Traitement du symbole "J12:Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical".
+Info: Traitement du symbole "J13:Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical".
+Info: Traitement du symbole "J14:Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical".
+Info: Traitement du symbole "J15:Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical".
+Info: Traitement du symbole "J16:Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical".
+Info: Traitement du symbole "J17:Connector_PinSocket_2.54mm:PinSocket_2x22_P2.54mm_Vertical".
+Info: Traitement du symbole "J18:Connector_PinSocket_2.54mm:PinSocket_2x22_P2.54mm_Vertical".
+Info: Traitement du symbole "JP1:Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical".
+Info: Traitement du symbole "L1:Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm".
+Info: Traitement du symbole "L2:Inductor_SMD:L_Sunlord_MWSA0412S".
+Info: Traitement du symbole "LS1:Buzzer_Beeper:Buzzer_TDK_PS1240P02BT_D12.2mm_H6.5mm".
+Info: Traitement du symbole "M1:Connector_JST:JST_PH_S6B-PH-K_1x06_P2.00mm_Horizontal".
+Info: Traitement du symbole "M2:Connector_JST:JST_PH_S6B-PH-K_1x06_P2.00mm_Horizontal".
+Info: Traitement du symbole "Q1:Package_TO_SOT_SMD:SOT-23".
+Info: Traitement du symbole "Q2:Package_TO_SOT_SMD:SOT-23".
+Info: Traitement du symbole "Q3:Package_TO_SOT_SMD:SOT-23".
+Info: Traitement du symbole "Q4:Package_TO_SOT_SMD:SOT-23".
+Info: Traitement du symbole "Q5:Package_TO_SOT_SMD:SOT-23".
+Info: Traitement du symbole "Q6:Package_TO_SOT_SMD:SOT-23".
+Info: Traitement du symbole "Q7:Package_TO_SOT_SMD:SOT-23".
+Info: Traitement du symbole "Q8:Package_TO_SOT_SMD:SOT-23".
+Info: Traitement du symbole "Q9:Package_TO_SOT_SMD:SOT-23".
+Info: Traitement du symbole "R1:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R2:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R7:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R8:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R9:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R10:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R11:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R12:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R15:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R16:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R17:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R19:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R29:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R30:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R31:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R32:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R33:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R34:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R35:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R36:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R37:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R38:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R39:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R40:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R41:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R42:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R43:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R44:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R45:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R46:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R47:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R48:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R49:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R50:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R51:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R52:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R53:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R54:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R55:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R56:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R63:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R64:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R65:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R66:Resistor_SMD:R_0603_1608Metric".
+Info: Traitement du symbole "R67:Resistor_SMD:R_0603_1608Metric".
+Attention: Pas d'équipotentielle pour composant 'J1' pad 'MP' (pas de pin MP en symbole).
+Attention: Pas d'équipotentielle pour composant 'J1' pad 'MP' (pas de pin MP en symbole).
+Attention: Pas d'équipotentielle pour composant 'J4' pad 'MP' (pas de pin MP en symbole).
+Attention: Pas d'équipotentielle pour composant 'J4' pad 'MP' (pas de pin MP en symbole).
+Attention: Pas d'équipotentielle pour composant 'J8' pad 'MP' (pas de pin MP en symbole).
+Attention: Pas d'équipotentielle pour composant 'J8' pad 'MP' (pas de pin MP en symbole).
+Attention: Pas d'équipotentielle pour composant 'SW1' pad 'MP' (pas de pin MP en symbole).
+Attention: Pas d'équipotentielle pour composant 'SW1' pad 'MP' (pas de pin MP en symbole).
+Erreur: Ne peut ajouter le composant 'H2' (empreinte non assignée).
+Erreur: Ne peut ajouter le composant 'H3' (empreinte non assignée).
+Erreur: Ne peut ajouter le composant 'H5' (empreinte non assignée).
+Erreur: Ne peut ajouter le composant 'H6' (empreinte non assignée).
+
+
+Info: Total warnings: 8, erreurs: 4.

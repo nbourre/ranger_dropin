@@ -13753,6 +13753,729 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "ESP32S3:Conn_01x04_JST_SH"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x04"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Connecteur 01x04 JST SH (QWIIC) avec pattes de fixation MP non connectees"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_* Connector*:*_1x??-1MP*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x04_JST_SH_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ESP32S3:74HCT541_TSSOP"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -7.62 16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "74HCT541"
+				(at -7.62 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/gpn/sn74HCT541"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "8-bit Buffer/Line Driver 3-state outputs"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "TTL BUFFER 3State BUS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "DIP?20* TSSOP*4.4x6.5mm*P0.65mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "74HCT541_TSSOP_1_0"
+				(polyline
+					(pts
+						(xy -1.27 -1.6002) (xy 0.635 -1.6002) (xy 0.635 0.9398) (xy 1.27 0.9398)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -1.6002) (xy -0.635 0.9398) (xy 0.635 0.9398)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 3.4798) (xy -1.27 4.7498) (xy -1.27 2.2098) (xy 1.27 3.4798)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input inverted
+					(at -12.7 -10.16 0)
+					(length 5.08)
+					(name "G1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 12.7 0)
+					(length 5.08)
+					(name "A0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 10.16 0)
+					(length 5.08)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 7.62 0)
+					(length 5.08)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 5.08 0)
+					(length 5.08)
+					(name "A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 2.54 0)
+					(length 5.08)
+					(name "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 0 0)
+					(length 5.08)
+					(name "A5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -2.54 0)
+					(length 5.08)
+					(name "A6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -5.08 0)
+					(length 5.08)
+					(name "A7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -20.32 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 -5.08 180)
+					(length 5.08)
+					(name "Y7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 -2.54 180)
+					(length 5.08)
+					(name "Y6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 0 180)
+					(length 5.08)
+					(name "Y5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 2.54 180)
+					(length 5.08)
+					(name "Y4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 5.08 180)
+					(length 5.08)
+					(name "Y3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 7.62 180)
+					(length 5.08)
+					(name "Y2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 10.16 180)
+					(length 5.08)
+					(name "Y1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 12.7 180)
+					(length 5.08)
+					(name "Y0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input inverted
+					(at -12.7 -12.7 0)
+					(length 5.08)
+					(name "G2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 20.32 270)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74HCT541_TSSOP_1_1"
+				(rectangle
+					(start -7.62 15.24)
+					(end 7.62 -15.24)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 513.08 336.55)
@@ -13873,7 +14596,7 @@
 		)
 		(uuid "4ce7a65c-aa0f-49d1-8a90-11232896b39e")
 	)
-	(text "Makeblock RGB light sensor panel (PRGB): 5 V data buffer, KEY = V-BAT -> Q9 (active low), A2/A3 5 V -> 2.63 V dividers, GND supports"
+	(text "Makeblock RGB light sensor panel (PRGB): 5 V data buffer, KEY = V-BAT -> Q9 (active low), D1/D2 5 V -> 2.63 V dividers, GND supports"
 		(exclude_from_sim no)
 		(at 124.46 146.05 0)
 		(effects
@@ -13884,7 +14607,7 @@
 		)
 		(uuid "4d93883c-b5a2-426b-b844-8e6d953e524e")
 	)
-	(text "Pour tous les convertisseurs de niveaux bidirectionnels il faut mettre le GPIO en open-drain. (PA_S1, PA_S2, PB_S1, PB_S2, D9 et D10)"
+	(text "Pour tous les convertisseurs de niveaux bidirectionnels il faut mettre le GPIO en open-drain. (PA_S1, PA_S2, PB_S1, PB_S2, D14 et D10)"
 		(exclude_from_sim no)
 		(at 470.916 181.61 0)
 		(effects
@@ -13930,7 +14653,7 @@
 		)
 		(uuid "6e9e77ea-9848-448b-b4a4-cfa201d74bb1")
 	)
-	(text "CORRECTIONS DU 24-11-2026 A VALIDER (cocher apres verification)\n\n[ ] 1. U2 (74HCT541) - commandes moteurs : U2 a ete retourne en miroir et ses entrees etaient decalees.\n       Les fils directs U2 -> U3 sont remplaces par des etiquettes sur les sorties de U2 :\n       D4 -> broche 5 -> sortie 15 = M1_IN1      D5 -> broche 6 -> sortie 14 = M1_IN2\n       D6 -> broche 7 -> sortie 13 = M2_IN1      D7 -> broche 4 -> sortie 16 = M2_IN2\n       SDA (broche 8) et SCL (broche 9) : sorties 12 et 11 non connectees (avant : elles commandaient le moteur 2).\n\n[ ] 2. DEL temoins : R7/D2 = D4, R8/D3 = D5, R9/D4 = D6, R10/D5 = D7.\n       Avant : D4 et D7 sans DEL, et les DEL D4/D5 branchees sur SDA/SCL (bus I2C bloque vers 2 V).\n\n[ ] 3. Symbole +5V_SERVO remis sur C7 (net de C7, F7, H7, H8) : nom du net et classe Alim_5V 1,9 mm retablis.\n\nVerification : netlist recalculee, identique a Copie_Beaper-Esp32s3 (sauf ordre des entrees de U2,\nR29/R30 echangees et noms A4/SDA fusionnes, sans effet electrique). A faire : ERC puis F8 dans le PCB.\nAncienne version : Beaper-Esp32s3.kicad_sch.avant-correctionU2"
+	(text "CORRECTIONS DU 24-11-2026 A VALIDER (cocher apres verification)\n\n[ ] 1. U2 (74HCT541) - commandes moteurs : U2 a ete retourne en miroir et ses entrees etaient decalees.\n       Les fils directs U2 -> U3 sont remplaces par des etiquettes sur les sorties de U2 :\n       D16 -> broche 5 -> sortie 15 = M1_IN1      D17 -> broche 6 -> sortie 14 = M1_IN2\n       D18 -> broche 7 -> sortie 13 = M2_IN1      D15 -> broche 4 -> sortie 16 = M2_IN2\n       SDA (broche 8) et SCL (broche 9) : sorties 12 et 11 non connectees (avant : elles commandaient le moteur 2).\n\n[ ] 2. DEL temoins : R7/D2 = D16, R8/D3 = D17, R9/D4 = D18, R10/D5 = D15.\n       Avant : D16 et D15 sans DEL, et les DEL D4/D5 branchees sur SDA/SCL (bus I2C bloque vers 2 V).\n\n[ ] 3. Symbole +5V_SERVO remis sur C7 (net de C7, F7, H7, H8) : nom du net et classe Alim_5V 1,9 mm retablis.\n\nVerification : netlist recalculee, identique a Copie_Beaper-Esp32s3 (sauf ordre des entrees de U2,\nR29/R30 echangees et noms A4/SDA fusionnes, sans effet electrique). A faire : ERC puis F8 dans le PCB.\nAncienne version : Beaper-Esp32s3.kicad_sch.avant-correctionU2"
 		(exclude_from_sim no)
 		(at 792.48 172.72 0)
 		(effects
@@ -13942,7 +14665,7 @@
 		)
 		(uuid "743adb9c-ea77-45a9-8a0f-b337e59a4dce")
 	)
-	(text "A VALIDER (2) : DEL D2-D5 = D4-D7"
+	(text "A VALIDER (2) : DEL D2-D5 = D16, D17, D18, D15"
 		(exclude_from_sim no)
 		(at 469.646 418.084 0)
 		(effects
@@ -13967,7 +14690,7 @@
 		)
 		(uuid "8ff6d944-3036-441a-a37a-ba2bcce8ed49")
 	)
-	(text "Pull-downs R57-R62: keep U2 inputs low while the ESP32 is in reset / flashing\n(GPIO15-18 have no internal pull at reset; motors and servos must not move)."
+	(text "Pull-downs RN1/RN2: keep U2 inputs low while the ESP32 is in reset / flashing\n(GPIO15-18 have no internal pull at reset; motors and servos must not move)."
 		(exclude_from_sim no)
 		(at 110.236 66.04 0)
 		(effects
@@ -21699,7 +22422,7 @@
 		)
 		(uuid "fdb43e02-a164-41df-9f84-b842c2b3ead5")
 	)
-	(label "D5"
+	(label "D17"
 		(at 525.78 335.28 90)
 		(effects
 			(font
@@ -21729,7 +22452,7 @@
 		)
 		(uuid "0324f267-9044-48e4-997b-90d5e78791ae")
 	)
-	(label "A2"
+	(label "D1"
 		(at 740.41 416.56 90)
 		(effects
 			(font
@@ -21749,7 +22472,7 @@
 		)
 		(uuid "044134b3-555a-4627-88eb-bd927125c31c")
 	)
-	(label "D7"
+	(label "D15"
 		(at 615.95 368.3 180)
 		(effects
 			(font
@@ -21769,7 +22492,7 @@
 		)
 		(uuid "072b59e9-83ad-4900-8640-3a6fd8a9d6d0")
 	)
-	(label "ENC2A"
+	(label "D21{slash}ENC2A"
 		(at 359.41 440.69 0)
 		(effects
 			(font
@@ -21779,7 +22502,7 @@
 		)
 		(uuid "097746e3-77a4-4fbf-9935-6dfac5335428")
 	)
-	(label "A5/SCL"
+	(label "D9{slash}SCL"
 		(at 245.11 491.49 180)
 		(effects
 			(font
@@ -21789,7 +22512,7 @@
 		)
 		(uuid "0bea7592-3cb4-4788-b4db-f80f0914b9ac")
 	)
-	(label "A3_PANEL"
+	(label "D2_PANEL"
 		(at 807.72 419.1 180)
 		(effects
 			(font
@@ -21819,7 +22542,7 @@
 		)
 		(uuid "12c6c55d-7546-4eeb-a23a-ccb69187949a")
 	)
-	(label "A4{slash}SDA"
+	(label "D8{slash}SDA"
 		(at 339.09 518.16 180)
 		(effects
 			(font
@@ -21839,7 +22562,7 @@
 		)
 		(uuid "141e2c41-63a9-4b3a-99e8-57f7979e9c2d")
 	)
-	(label "A5{slash}SCL"
+	(label "D9{slash}SCL"
 		(at 339.09 528.32 180)
 		(effects
 			(font
@@ -21849,7 +22572,7 @@
 		)
 		(uuid "14e6c21f-a0f1-418f-a66c-162b5fa65f21")
 	)
-	(label "PB_S1"
+	(label "D42{slash}PB_S1"
 		(at 643.89 363.22 0)
 		(effects
 			(font
@@ -21869,7 +22592,7 @@
 		)
 		(uuid "15db2bdd-7942-4e30-9665-bab6db9527cc")
 	)
-	(label "D13/SCK"
+	(label "D12{slash}SCK"
 		(at 615.95 393.7 180)
 		(effects
 			(font
@@ -21879,7 +22602,7 @@
 		)
 		(uuid "18591fb8-227a-4738-a463-4de6df182f96")
 	)
-	(label "A5{slash}SCL"
+	(label "D9{slash}SCL"
 		(at 412.75 527.05 180)
 		(effects
 			(font
@@ -21889,7 +22612,7 @@
 		)
 		(uuid "1b1803b8-c121-4c9d-9e8c-c8e260b169f1")
 	)
-	(label "D7"
+	(label "D15"
 		(at 541.02 335.28 90)
 		(effects
 			(font
@@ -21919,7 +22642,7 @@
 		)
 		(uuid "1cc22b72-346a-4623-be7f-4a91a9e84854")
 	)
-	(label "PA_S2"
+	(label "D4{slash}PA_S2"
 		(at 685.8 320.04 180)
 		(effects
 			(font
@@ -21929,7 +22652,7 @@
 		)
 		(uuid "210c0e57-6f0b-4b79-be23-d3ba9b66bf31")
 	)
-	(label "A2"
+	(label "D1"
 		(at 778.51 407.67 0)
 		(effects
 			(font
@@ -21969,7 +22692,7 @@
 		)
 		(uuid "2338ee27-a81b-4d95-a79a-d26d1987c63b")
 	)
-	(label "D12/CIPO"
+	(label "D13{slash}CIPO"
 		(at 615.95 396.24 180)
 		(effects
 			(font
@@ -21979,7 +22702,7 @@
 		)
 		(uuid "2672c6c3-40bc-4a7d-8f31-9daf61a5dd95")
 	)
-	(label "VOL_BAT"
+	(label "D3{slash}VOL_BAT"
 		(at 850.9 584.2 0)
 		(effects
 			(font
@@ -21989,7 +22712,7 @@
 		)
 		(uuid "28513e27-9675-4616-b100-76ac1b33701c")
 	)
-	(label "ENC1B"
+	(label "D39{slash}ENC1B"
 		(at 359.41 374.65 0)
 		(effects
 			(font
@@ -22009,7 +22732,7 @@
 		)
 		(uuid "2c4609ab-83cc-496c-8bdc-f7f22308e2db")
 	)
-	(label "IMU_INT1"
+	(label "D46{slash}IMU_INT1"
 		(at 615.95 383.54 180)
 		(effects
 			(font
@@ -22019,7 +22742,7 @@
 		)
 		(uuid "2f229450-1249-4e6d-8183-5dbbe0bfc6f3")
 	)
-	(label "D9"
+	(label "D14"
 		(at 560.07 629.92 180)
 		(effects
 			(font
@@ -22039,7 +22762,7 @@
 		)
 		(uuid "2fa36328-1af7-4851-a2aa-ca483c404642")
 	)
-	(label "VOL_BAT"
+	(label "D3{slash}VOL_BAT"
 		(at 615.95 381 180)
 		(effects
 			(font
@@ -22059,7 +22782,7 @@
 		)
 		(uuid "311b47c7-a716-47dc-8df1-8334a334f62c")
 	)
-	(label "A7"
+	(label "D7"
 		(at 615.95 365.76 180)
 		(effects
 			(font
@@ -22079,7 +22802,7 @@
 		)
 		(uuid "336608e0-f832-4d2e-9d99-200c502a205c")
 	)
-	(label "ENC2B"
+	(label "D47{slash}ENC2B"
 		(at 359.41 435.61 0)
 		(effects
 			(font
@@ -22089,7 +22812,7 @@
 		)
 		(uuid "342b00f0-8b3c-48c6-bf72-a9273cd59ff2")
 	)
-	(label "ENC2A"
+	(label "D21{slash}ENC2A"
 		(at 643.89 393.7 0)
 		(effects
 			(font
@@ -22169,7 +22892,7 @@
 		)
 		(uuid "50b90a27-dd1d-4936-971c-fdc2405e664b")
 	)
-	(label "PA_S1"
+	(label "D40{slash}PA_S1"
 		(at 643.89 368.3 0)
 		(effects
 			(font
@@ -22179,7 +22902,7 @@
 		)
 		(uuid "5100edf5-78f5-4988-a61b-b399d404d37a")
 	)
-	(label "D9"
+	(label "D14"
 		(at 615.95 398.78 180)
 		(effects
 			(font
@@ -22189,7 +22912,7 @@
 		)
 		(uuid "51cb49b8-5c1d-4060-bfbb-2a02b995e266")
 	)
-	(label "D5"
+	(label "D17"
 		(at 586.74 373.38 180)
 		(effects
 			(font
@@ -22199,7 +22922,7 @@
 		)
 		(uuid "52ba8be6-91ef-48ab-9f5e-737f88ae8929")
 	)
-	(label "D12{slash}CIPO"
+	(label "D13{slash}CIPO"
 		(at 560.07 635 180)
 		(effects
 			(font
@@ -22209,7 +22932,7 @@
 		)
 		(uuid "54f523c5-bb1e-46b5-bfdc-da80ba7ce3ec")
 	)
-	(label "A6"
+	(label "D6"
 		(at 615.95 363.22 180)
 		(effects
 			(font
@@ -22229,7 +22952,7 @@
 		)
 		(uuid "56f15155-2cbc-4246-8953-5c11dc634ff6")
 	)
-	(label "A6"
+	(label "D6"
 		(at 586.74 363.22 180)
 		(effects
 			(font
@@ -22279,7 +23002,7 @@
 		)
 		(uuid "5b23a5ef-7e8a-4f8d-ab6b-1af4244200b5")
 	)
-	(label "ENC2B"
+	(label "D47{slash}ENC2B"
 		(at 643.89 391.16 0)
 		(effects
 			(font
@@ -22289,7 +23012,7 @@
 		)
 		(uuid "5d0d2aba-f4dc-4f23-ac4c-d80e50733007")
 	)
-	(label "D6"
+	(label "D18"
 		(at 615.95 375.92 180)
 		(effects
 			(font
@@ -22299,7 +23022,7 @@
 		)
 		(uuid "5e4448f5-18af-4a6f-a0a1-7de9dd51f5b4")
 	)
-	(label "PA_S2"
+	(label "D4{slash}PA_S2"
 		(at 615.95 358.14 180)
 		(effects
 			(font
@@ -22309,7 +23032,7 @@
 		)
 		(uuid "616d00fd-2503-4ecd-89b7-76ad2073016c")
 	)
-	(label "A6"
+	(label "D6"
 		(at 548.64 335.28 90)
 		(effects
 			(font
@@ -22329,7 +23052,7 @@
 		)
 		(uuid "6b5b12ec-226e-4c4d-9d8c-c17240fb1b48")
 	)
-	(label "A3"
+	(label "D2"
 		(at 760.73 416.56 90)
 		(effects
 			(font
@@ -22339,7 +23062,7 @@
 		)
 		(uuid "6bcc846b-00d7-49c5-a411-8bf6b704db03")
 	)
-	(label "KEY_GPIO"
+	(label "D38{slash}KEY_GPIO"
 		(at 736.6 373.38 180)
 		(effects
 			(font
@@ -22349,7 +23072,7 @@
 		)
 		(uuid "6f3d117d-3db2-451e-b6b8-d450974c2e65")
 	)
-	(label "A7"
+	(label "D7"
 		(at 586.74 365.76 180)
 		(effects
 			(font
@@ -22369,7 +23092,7 @@
 		)
 		(uuid "71699f33-961f-4742-a1b3-76748105831d")
 	)
-	(label "D4"
+	(label "D16"
 		(at 586.74 370.84 180)
 		(effects
 			(font
@@ -22379,7 +23102,7 @@
 		)
 		(uuid "721f486a-b871-4c92-bd10-b3520347803f")
 	)
-	(label "A7"
+	(label "D7"
 		(at 556.26 335.28 90)
 		(effects
 			(font
@@ -22389,7 +23112,7 @@
 		)
 		(uuid "7472b4a3-0861-49a6-91dd-9b2ef82e6855")
 	)
-	(label "A4{slash}SDA"
+	(label "D8{slash}SDA"
 		(at 412.75 524.51 180)
 		(effects
 			(font
@@ -22429,7 +23152,7 @@
 		)
 		(uuid "796811c0-c8bb-4aac-bf11-1d322ac8a191")
 	)
-	(label "A1"
+	(label "D5"
 		(at 525.78 311.15 0)
 		(effects
 			(font
@@ -22449,7 +23172,7 @@
 		)
 		(uuid "7cfd58d5-501b-4170-aed6-813badf9914f")
 	)
-	(label "A5/SCL"
+	(label "D9{slash}SCL"
 		(at 615.95 386.08 180)
 		(effects
 			(font
@@ -22459,7 +23182,7 @@
 		)
 		(uuid "8494588a-a470-456a-92d0-1edf2c3b1e5e")
 	)
-	(label "PB_S2"
+	(label "D41{slash}PB_S2"
 		(at 643.89 365.76 0)
 		(effects
 			(font
@@ -22469,7 +23192,7 @@
 		)
 		(uuid "84ae7ae5-5bea-4fa4-ae74-3360715437c1")
 	)
-	(label "D8"
+	(label "D45"
 		(at 643.89 386.08 0)
 		(effects
 			(font
@@ -22499,7 +23222,7 @@
 		)
 		(uuid "87962692-12d6-411d-8f04-9833d414bf87")
 	)
-	(label "A2"
+	(label "D1"
 		(at 643.89 358.14 0)
 		(effects
 			(font
@@ -22509,7 +23232,7 @@
 		)
 		(uuid "884edbb0-a0be-4499-86a7-27f85fa9a261")
 	)
-	(label "A4{slash}SDA"
+	(label "D8{slash}SDA"
 		(at 586.74 378.46 180)
 		(effects
 			(font
@@ -22519,7 +23242,7 @@
 		)
 		(uuid "8b39f675-86c2-4fdf-a1bb-10b4a34b5d2a")
 	)
-	(label "D13{slash}SCK"
+	(label "D12{slash}SCK"
 		(at 560.07 622.3 180)
 		(effects
 			(font
@@ -22549,7 +23272,7 @@
 		)
 		(uuid "8d1854e0-a164-4597-bbaf-e2433afee3c3")
 	)
-	(label "A4/SDA"
+	(label "D8{slash}SDA"
 		(at 156.21 547.37 180)
 		(effects
 			(font
@@ -22559,7 +23282,7 @@
 		)
 		(uuid "8e3031cb-09a5-4898-b707-f542d07b44ba")
 	)
-	(label "A5{slash}SCL"
+	(label "D9{slash}SCL"
 		(at 584.2 386.08 180)
 		(effects
 			(font
@@ -22569,7 +23292,7 @@
 		)
 		(uuid "9316902d-d0f7-46a6-ac96-94705aa09462")
 	)
-	(label "A3"
+	(label "D2"
 		(at 768.35 416.56 90)
 		(effects
 			(font
@@ -22579,7 +23302,7 @@
 		)
 		(uuid "94a739a2-ec32-47a7-873b-b71ab739629a")
 	)
-	(label "A3"
+	(label "D2"
 		(at 778.51 412.75 0)
 		(effects
 			(font
@@ -22589,7 +23312,7 @@
 		)
 		(uuid "9502145c-83fd-441a-9fca-b8fd62385e69")
 	)
-	(label "PB_S2"
+	(label "D41{slash}PB_S2"
 		(at 688.34 364.49 180)
 		(effects
 			(font
@@ -22599,7 +23322,7 @@
 		)
 		(uuid "9d2614c7-d00b-40c1-a684-bf8b2e0ae4a9")
 	)
-	(label "RGB_3V3"
+	(label "D0{slash}RGB_3V3"
 		(at 740.41 469.9 180)
 		(effects
 			(font
@@ -22609,7 +23332,7 @@
 		)
 		(uuid "9ea18497-6e1e-40b2-9488-5074192874eb")
 	)
-	(label "A4/SDA"
+	(label "D8{slash}SDA"
 		(at 492.76 524.51 0)
 		(effects
 			(font
@@ -22619,7 +23342,7 @@
 		)
 		(uuid "a26b49a8-be03-4345-9cfe-27b33784710c")
 	)
-	(label "PA_S1"
+	(label "D40{slash}PA_S1"
 		(at 685.8 297.18 180)
 		(effects
 			(font
@@ -22629,7 +23352,7 @@
 		)
 		(uuid "a2ed6c2f-5701-4a5e-b227-f46e614c020b")
 	)
-	(label "KEY_GPIO"
+	(label "D38{slash}KEY_GPIO"
 		(at 643.89 373.38 0)
 		(effects
 			(font
@@ -22639,7 +23362,7 @@
 		)
 		(uuid "a34cbb6d-f022-4c90-ac6d-fdfb4fe92795")
 	)
-	(label "D7"
+	(label "D15"
 		(at 586.74 368.3 180)
 		(effects
 			(font
@@ -22679,7 +23402,7 @@
 		)
 		(uuid "a9546588-9ba3-4934-8d38-c6c128f84367")
 	)
-	(label "D8"
+	(label "D45"
 		(at 683.26 386.08 0)
 		(effects
 			(font
@@ -22689,7 +23412,7 @@
 		)
 		(uuid "a95f1857-e999-4a73-a9ae-3c0ae09341a9")
 	)
-	(label "D6"
+	(label "D18"
 		(at 533.4 335.28 90)
 		(effects
 			(font
@@ -22709,7 +23432,7 @@
 		)
 		(uuid "aa7d31ab-25fd-47a8-9df1-496298650199")
 	)
-	(label "D6"
+	(label "D18"
 		(at 586.74 375.92 180)
 		(effects
 			(font
@@ -22719,7 +23442,7 @@
 		)
 		(uuid "ab1643ba-6ec0-4d0f-afc5-34bd4b43a518")
 	)
-	(label "A4/SDA"
+	(label "D8{slash}SDA"
 		(at 615.95 378.46 180)
 		(effects
 			(font
@@ -22729,7 +23452,7 @@
 		)
 		(uuid "addb45e5-d603-4f83-8085-1b977105e874")
 	)
-	(label "A2"
+	(label "D1"
 		(at 748.03 416.56 90)
 		(effects
 			(font
@@ -22739,7 +23462,7 @@
 		)
 		(uuid "ae15a2a0-64ed-4b9d-a1c6-3123e01b5dc3")
 	)
-	(label "ENC1B"
+	(label "D39{slash}ENC1B"
 		(at 643.89 370.84 0)
 		(effects
 			(font
@@ -22769,7 +23492,7 @@
 		)
 		(uuid "bdb116e4-836a-4f0b-86f6-ec4bb0915fb6")
 	)
-	(label "RGB_3V3"
+	(label "D0{slash}RGB_3V3"
 		(at 643.89 383.54 0)
 		(effects
 			(font
@@ -22799,7 +23522,7 @@
 		)
 		(uuid "ccbc6062-6ccd-4345-8421-b0fc964db933")
 	)
-	(label "A5/SCL"
+	(label "D9{slash}SCL"
 		(at 156.21 549.91 180)
 		(effects
 			(font
@@ -22829,7 +23552,7 @@
 		)
 		(uuid "d7290aac-ef99-400e-ac4d-86aed3118a87")
 	)
-	(label "ENC1A"
+	(label "D48{slash}ENC1A"
 		(at 359.41 384.81 0)
 		(effects
 			(font
@@ -22849,7 +23572,7 @@
 		)
 		(uuid "d9a2497c-6787-4252-8a16-4ac4092cb56f")
 	)
-	(label "PB_S1"
+	(label "D42{slash}PB_S1"
 		(at 688.34 341.63 180)
 		(effects
 			(font
@@ -22859,7 +23582,7 @@
 		)
 		(uuid "d9bcedc4-a81a-4b75-ae87-6bf0fff24772")
 	)
-	(label "A5/SCL"
+	(label "D9{slash}SCL"
 		(at 496.57 547.37 0)
 		(effects
 			(font
@@ -22869,7 +23592,7 @@
 		)
 		(uuid "df8af93c-fce7-41d7-9018-5fdfc0909fc4")
 	)
-	(label "D9"
+	(label "D14"
 		(at 572.77 693.42 0)
 		(effects
 			(font
@@ -22879,7 +23602,7 @@
 		)
 		(uuid "e20454bf-1339-4864-b3e2-5ddcad4a4acc")
 	)
-	(label "A2_PANEL"
+	(label "D1_PANEL"
 		(at 807.72 416.56 180)
 		(effects
 			(font
@@ -22889,7 +23612,7 @@
 		)
 		(uuid "e2a0909c-8999-431d-a074-e8524a366542")
 	)
-	(label "ENC1A"
+	(label "D48{slash}ENC1A"
 		(at 643.89 388.62 0)
 		(effects
 			(font
@@ -22899,7 +23622,7 @@
 		)
 		(uuid "e426fbc5-5481-4776-a61d-4cadffcecda5")
 	)
-	(label "D4"
+	(label "D16"
 		(at 518.16 335.28 90)
 		(effects
 			(font
@@ -22909,7 +23632,7 @@
 		)
 		(uuid "e462c72c-41b6-4ea2-8847-dfa997960259")
 	)
-	(label "D4"
+	(label "D16"
 		(at 615.95 370.84 180)
 		(effects
 			(font
@@ -22929,7 +23652,7 @@
 		)
 		(uuid "eac5e7ab-9fe8-4609-89b3-9b201ea42bcf")
 	)
-	(label "IMU_INT1"
+	(label "D46{slash}IMU_INT1"
 		(at 191.77 544.83 0)
 		(effects
 			(font
@@ -22959,7 +23682,7 @@
 		)
 		(uuid "f0e74bc5-362a-447d-9312-e44a44b7f9b6")
 	)
-	(label "A1"
+	(label "D5"
 		(at 615.95 360.68 180)
 		(effects
 			(font
@@ -22979,7 +23702,7 @@
 		)
 		(uuid "f6b241d0-1665-47f7-b3a2-126310c16268")
 	)
-	(label "D5"
+	(label "D17"
 		(at 615.95 373.38 180)
 		(effects
 			(font
@@ -23009,7 +23732,7 @@
 		)
 		(uuid "faffff58-3bf9-4cc9-acf9-4ca72785964f")
 	)
-	(label "A4/SDA"
+	(label "D8{slash}SDA"
 		(at 245.11 488.95 180)
 		(effects
 			(font
@@ -23019,7 +23742,7 @@
 		)
 		(uuid "fdaf31f5-0a63-4d01-a4d7-89f03ae6e104")
 	)
-	(label "A3"
+	(label "D2"
 		(at 643.89 360.68 0)
 		(effects
 			(font
@@ -35554,7 +36277,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
+		(lib_id "ESP32S3:Conn_01x04_JST_SH")
 		(at 238.76 518.16 0)
 		(mirror y)
 		(unit 1)
@@ -35607,7 +36330,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Connecteur 01x04 JST SH (QWIIC) avec pattes de fixation MP non connectees"
 			(at 238.76 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -36119,7 +36842,7 @@
 		)
 	)
 	(symbol
-		(lib_id "74xx:74HCT541")
+		(lib_id "ESP32S3:74HCT541_TSSOP")
 		(at 488.95 375.92 0)
 		(mirror y)
 		(unit 1)
@@ -36716,7 +37439,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
+		(lib_id "ESP32S3:Conn_01x04_JST_SH")
 		(at 374.65 521.97 0)
 		(mirror y)
 		(unit 1)
@@ -36772,7 +37495,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Connecteur 01x04 JST SH (QWIIC) avec pattes de fixation MP non connectees"
 			(at 374.65 521.97 0)
 			(hide yes)
 			(show_name no)
@@ -38479,7 +39202,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 875.03 571.5 0)
 		(mirror y)
 		(unit 1)

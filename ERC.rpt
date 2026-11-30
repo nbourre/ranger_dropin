@@ -1,0 +1,27 @@
+ERC report (2026-11-28T15:59:02, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[pin_to_pin]: Les pins de type Bidirectionnel et Power output sont connectées
+    ; warning
+    @(6250 mils, 21150 mils): Symbol U6 Pin 1 [SDO/SA0, Bidirectionnel, Ligne]
+    @(39550 mils, 21050 mils): Symbol #PWR0126 Pin 1 [Power output, Ligne]
+[pin_to_pin]: Les pins de type Bidirectionnel et Power output sont connectées
+    ; warning
+    @(6250 mils, 21250 mils): Symbol U6 Pin 2 [SDX, Bidirectionnel, Ligne]
+    @(39550 mils, 21050 mils): Symbol #PWR0126 Pin 1 [Power output, Ligne]
+[pin_to_pin]: Conflict problem between pins
+    ; warning (excluded)
+    @(6250 mils, 21150 mils): Symbol U6 Pin 1 [SDO/SA0, Bidirectionnel, Ligne]
+    @(39550 mils, 21050 mils): Symbol #PWR0126 Pin 1 [Power output, Ligne]
+[pin_to_pin]: Conflict problem between pins
+    ; warning (excluded)
+    @(6250 mils, 21250 mils): Symbol U6 Pin 2 [SDX, Bidirectionnel, Ligne]
+    @(39550 mils, 21050 mils): Symbol #PWR0126 Pin 1 [Power output, Ligne]
+
+ ** ERC messages: 4  Errors 0  Warnings 4
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - Assigned footprint doesn't match footprint filters

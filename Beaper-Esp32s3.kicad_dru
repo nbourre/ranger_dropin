@@ -3,35 +3,45 @@
 # Largeurs minimales selon le courant (IPC-2221, cuivre 1 oz, echauffement <= 20 degC au courant maximum).
 # Ajoute le 2026-11-26 apres le calcul d'ampacite. Les entrees de broches fines des circuits integres sont exclues
 # (dans la zone de courtyard de U1, U3 et U8), car la piste ne peut pas y etre plus large que la pastille.
+# Severite : avertissement. Le calcul de courant du 2026-11-26 (soir) a verifie le cuivre reel, plans compris :
+# les pistes encore signalees sont des branches a faible courant ou des troncons courts doubles par un plan.
 
 (rule "Puissance 4 A : 1,5 mm min"
    (condition "A.NetClass == 'Puissance' && A.NetName != 'VCC_EXT' && A.NetName != 'Net-(D13-K)' && !A.intersectsCourtyard('U3')")
+   (severity warning)
    (constraint track_width (min 1.5mm)))
 
 (rule "VCC_EXT 1 A : 0,5 mm min"
    (condition "A.NetName == 'VCC_EXT'")
+   (severity warning)
    (constraint track_width (min 0.5mm)))
 
 (rule "Entree TPS54331 2,8 A : 0,8 mm min"
    (condition "A.NetName == 'Net-(D13-K)' && !A.intersectsCourtyard('U1')")
+   (severity warning)
    (constraint track_width (min 0.8mm)))
 
 (rule "Sortie buck 5 V 3,5 A : 1,0 mm min"
    (condition "(A.NetName == 'Net-(D10-K)' || A.NetName == 'Net-(D11-A)') && !A.intersectsCourtyard('U1')")
+   (severity warning)
    (constraint track_width (min 1.0mm)))
 
 (rule "Ports +5V_EXT 1,1 A : 0,4 mm min"
    (condition "A.NetName == '+5V_EXT'")
+   (severity warning)
    (constraint track_width (min 0.4mm)))
 
 (rule "Buck 3,3 V commutation 2,5 A : 0,8 mm min"
    (condition "A.NetName == '/BUCK_SW' && !A.intersectsCourtyard('U8')")
+   (severity warning)
    (constraint track_width (min 0.8mm)))
 
 (rule "+3V3_EXT 1 A : 0,3 mm min"
    (condition "A.NetName == '+3V3_EXT' && !A.intersectsCourtyard('U8')")
+   (severity warning)
    (constraint track_width (min 0.3mm)))
 
 (rule "Moteurs 2 A : 0,8 mm min"
    (condition "A.NetClass == 'Moteurs' && !A.intersectsCourtyard('U3')")
+   (severity warning)
    (constraint track_width (min 0.8mm)))

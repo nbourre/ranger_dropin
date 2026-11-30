@@ -1,0 +1,282 @@
+(footprint "PinSocket_1x07_P2.54mm_Module"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Through hole straight socket strip, 1x07, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
+	(tags "Through hole socket strip THT 1x07 2.54mm single row")
+	(property "Reference" "REF**"
+		(at -4.67 8.15 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d7d125c1-bb5d-4574-b2be-7e5033aad060")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PinSocket_1x07_P2.54mm_Module"
+		(at 0 18.01 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d1c8cfc3-92af-4deb-b92c-ed27b9d8ff9f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(line_spacing 0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "84607137-513b-4abb-9fc6-56934572c4c3")
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+		)
+	)
+	(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fee9dd5a-4793-4806-a10e-b736c736258f")
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+		)
+	)
+	(property "KiLib_Generator" "connector/pin_header_socket"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "528a508e-20b7-4b79-b9b5-8ead5dda91d0")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 -1.33)
+		(end 1.33 -1.33)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cac29cab-d611-4ad3-8abb-6e58d312a833")
+	)
+	(fp_line
+		(start -1.33 1.269999)
+		(end 1.33 1.269999)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "25525bab-eda8-4b5d-a840-204a2b535484")
+	)
+	(fp_line
+		(start -1.33 1.269999)
+		(end -1.33 16.569999)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5da80063-36e2-4de0-9fa5-8b6323b13e1b")
+	)
+	(fp_line
+		(start -1.33 16.569999)
+		(end 1.33 16.569999)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "928142bc-3f85-4af8-bbf7-f4e23b54eb07")
+	)
+	(fp_line
+		(start 1.77 -1.77)
+		(end 1.77 17.01)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "695279ad-32ce-4cb2-9f34-b58d2d30a1f1")
+	)
+	(fp_line
+		(start -1.77 -1.77)
+		(end 1.77 -1.77)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "97031672-c691-429b-9fff-55c69821ddec")
+	)
+	(fp_line
+		(start 1.77 17.01)
+		(end -1.77 17.01)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "da6a4729-7b96-41c0-9581-b518bc086756")
+	)
+	(fp_line
+		(start -1.77 17.01)
+		(end -1.77 -1.77)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "f2487fe7-ff9f-4928-9d20-0092bc4c4da0")
+	)
+	(fp_line
+		(start 0.635 -1.27)
+		(end 1.27 -0.635001)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "60df3180-cc18-4063-9bf5-f01e2b762259")
+	)
+	(fp_line
+		(start -1.27 -1.27)
+		(end 0.635 -1.27)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "d3cae9f0-dd5b-4062-9148-0bbfd8b8063d")
+	)
+	(fp_line
+		(start 1.27 -0.635001)
+		(end 1.27 16.51)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "781d4d2a-4eae-498a-a57d-041255057152")
+	)
+	(fp_line
+		(start 1.27 16.51)
+		(end -1.27 16.51)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "06c8ac79-f1d7-40f8-815f-2b806ef274e6")
+	)
+	(fp_line
+		(start -1.27 16.51)
+		(end -1.27 -1.27)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "22a46b8b-259b-4221-b7ea-c1230ae6e70d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 7.62 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0242812f-eb98-4473-9419-80158fff3d53")
+		(effects
+			(font
+				(size 0.25 0.25)
+				(thickness 0.05)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7d5ae0da-91a0-4331-946e-e8fe2ccd834e")
+	)
+	(pad "2" thru_hole circle
+		(at 0 2.54)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d2784bae-ffdf-43da-a8bb-173ee141279d")
+	)
+	(pad "3" thru_hole circle
+		(at 0 5.08)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d1d1e2b5-09ac-420c-9de4-121d3a551216")
+	)
+	(pad "4" thru_hole circle
+		(at 0 7.62)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "02ecfb55-c792-4c11-a76d-4c0f71baf7c8")
+	)
+	(pad "5" thru_hole circle
+		(at 0 10.16)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "81e24096-a5f6-4b2e-8655-76d309489b07")
+	)
+	(pad "6" thru_hole circle
+		(at 0 12.7)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "41447060-ef87-4832-8eb3-3cd8266f8e87")
+	)
+	(pad "7" thru_hole circle
+		(at 0 15.24)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2efaf969-7079-4777-b3d4-f2b6f7b251ea")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x07_P2.54mm_Vertical.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

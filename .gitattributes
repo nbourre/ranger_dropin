@@ -1,0 +1,13 @@
+# Auto-detect text files and normalize to LF in the repo and working tree
+* text=auto eol=lf
+
+# Force Windows-specific files to always use CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Explicitly exclude binary files from any line-ending conversion
+*.png binary
+*.jpg binary
+*.pdf binary
+*.zip binary

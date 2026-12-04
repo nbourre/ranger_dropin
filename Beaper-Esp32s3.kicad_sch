@@ -23677,7 +23677,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C76871"
+			(at 726.44 172.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:LED")
 		(at 560.07 175.26 270)
@@ -26094,7 +26103,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C2683355"
+			(at 519.43 462.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 571.5 116.84 0)
@@ -27932,7 +27950,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C157920"
+			(at 337.82 227.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Transistor_FET:BSS138")
 		(at 501.65 295.91 90)
@@ -28594,7 +28621,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C2937625"
+			(at 318.77 304.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 170.18 156.21 0)
@@ -29235,7 +29271,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C492403"
+			(at 254 327.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 801.37 186.69 270)
@@ -31195,7 +31240,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C2937625"
+			(at 450.85 285.75 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 125.73 69.85 0)
@@ -31887,7 +31941,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C2832270"
+			(at 830.58 193.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 212.09 304.8 0)
@@ -32516,7 +32579,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C2683355"
+			(at 772.16 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:VCC")
 		(at 236.22 100.33 0)
@@ -32677,7 +32749,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C2937625"
+			(at 430.53 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:D_Schottky")
 		(at 170.18 100.33 0)
@@ -33786,7 +33867,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C2937625"
+			(at 318.77 294.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 182.88 125.73 0)
@@ -34709,7 +34799,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C492403"
+			(at 254 345.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "ESP32S3:TPS54331DDA")
 		(at 205.74 63.5 0)
@@ -35253,7 +35352,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C2683355"
+			(at 769.62 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 801.37 181.61 270)
@@ -35583,7 +35691,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C492403"
+			(at 254 309.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 151.13 132.08 0)
@@ -36287,7 +36404,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C160404"
+			(at 254 292.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 228.6 86.36 0)
@@ -37530,7 +37656,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C160404"
+			(at 389.89 295.91 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 421.64 121.92 0)
@@ -38228,7 +38363,7 @@
 				)
 			)
 		)
-		(property "Value" "3.9uH"
+		(property "Value" "3.3uH"
 			(at 227.33 158.75 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38285,7 +38420,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C408336"
+			(at 227.33 161.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Transistor_FET:BSS138")
 		(at 718.82 68.58 270)
@@ -39037,7 +39181,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C541851"
+			(at 254 363.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:FerriteBead")
 		(at 396.24 232.41 270)
@@ -40554,7 +40707,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C541849"
+			(at 375.92 388.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x06")
 		(at 337.82 171.45 0)
@@ -40646,7 +40808,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C157920"
+			(at 337.82 171.45 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 224.79 304.8 0)
@@ -41186,7 +41357,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
@@ -42072,7 +42243,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C45783"
+			(at 236.22 165.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 561.34 411.48 0)
@@ -42229,7 +42409,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C541849"
+			(at 375.92 373.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 488.95 294.64 0)
@@ -44738,7 +44927,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C2937625"
+			(at 430.53 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+5V")
 		(at 504.19 118.11 0)
@@ -45164,7 +45362,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C46595973"
+			(at 553.72 398.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 488.95 317.5 0)
@@ -47077,7 +47284,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C45783"
+			(at 251.46 165.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 177.8 62.23 0)

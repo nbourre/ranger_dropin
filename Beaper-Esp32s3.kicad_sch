@@ -12142,6 +12142,212 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Regulator_Switching:AP63200WU"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -7.62 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "AP63200WU"
+				(at 2.54 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-6"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "2A, 500kHz Buck DC/DC Converter, adjustable output voltage, TSOT-23-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "2A Buck DC/DC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TSOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AP63200WU_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "AP63200WU_1_1"
+				(pin input line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "BST"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Regulator_Switching:AP63203WU"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -14918,6 +15124,12 @@
 		(uuid "2d6d4167-1433-41b5-9c67-d63d87aecd9b")
 	)
 	(junction
+		(at 226.06 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "31235d31-f0ba-46fd-8ed2-b709dc385522")
+	)
+	(junction
 		(at 274.32 327.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -15162,6 +15374,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5d749664-5856-46aa-a899-c7f9f38cc76c")
+	)
+	(junction
+		(at 226.06 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e8b6470-7ab1-4c07-afb1-ce974eeec8ad")
 	)
 	(junction
 		(at 544.83 149.86)
@@ -17831,6 +18049,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 166.37) (xy 218.44 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e46f913-6be5-496f-b370-c935bf267088")
+	)
+	(wire
+		(pts
 			(xy 342.9 171.45) (xy 355.6 171.45)
 		)
 		(stroke
@@ -19591,6 +19819,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 175.26) (xy 231.14 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9440bce2-dfc1-4a14-a572-688281d74c70")
+	)
+	(wire
+		(pts
 			(xy 659.13 157.48) (xy 670.56 157.48)
 		)
 		(stroke
@@ -20051,6 +20289,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 175.26) (xy 226.06 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a48e1079-6d8c-40f5-850c-4cab39fd360a")
+	)
+	(wire
+		(pts
 			(xy 535.94 144.78) (xy 516.89 144.78)
 		)
 		(stroke
@@ -20368,6 +20616,16 @@
 			(type default)
 		)
 		(uuid "b1471ae3-b4d5-41fd-b1c8-b254b11b37b3")
+	)
+	(wire
+		(pts
+			(xy 226.06 167.64) (xy 231.14 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b16d2694-f32d-4157-9cfa-d244ccad2fa1")
 	)
 	(wire
 		(pts
@@ -22379,6 +22637,16 @@
 		)
 		(uuid "112a1c74-4915-4d4e-b42a-b1d4c2140975")
 	)
+	(label "BUCK_FB"
+		(at 220.98 175.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "11957ea4-de2b-4ac8-a59e-9d9845a42f5b")
+	)
 	(label "M2_IN1"
 		(at 486.41 149.86 180)
 		(effects
@@ -23663,6 +23931,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C76871"
+			(at 726.44 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fcd7587b-250b-43ce-aec7-cf368d21a790")
 		)
@@ -23677,16 +23956,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C76871"
-			(at 726.44 172.72 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:LED")
 		(at 560.07 175.26 270)
@@ -26077,6 +26347,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2683355"
+			(at 519.43 462.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "038edaa0-c0e5-4b5c-acba-a750d8e36f4c")
 		)
@@ -26103,16 +26384,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C2683355"
-			(at 519.43 462.28 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 571.5 116.84 0)
@@ -26916,6 +27188,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 226.06 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "14e494bb-56be-4cda-9cb1-4947db63a776")
+		(property "Reference" "#PWR0154"
+			(at 226.06 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 226.06 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 203.2 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c95b2790-9434-4283-ac0a-4ee405b7768e")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR0154")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 407.67 292.1 0)
 		(mirror y)
@@ -27080,6 +27429,96 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR079")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 226.06 179.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1625a457-d78b-4d63-b6f0-bbc0f03c641f")
+		(property "Reference" "R69"
+			(at 228.6 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 228.6 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 226.06 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diviseur FB U8 (bas), 1 %"
+			(at 226.06 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 226.06 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fae93e9b-313f-4f3a-83d7-30190acf447c")
+		)
+		(pin "1"
+			(uuid "f875f715-ce12-4a71-848e-194ed13dd505")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R69")
 					(unit 1)
 				)
 			)
@@ -27924,6 +28363,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C157920"
+			(at 337.82 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "51c938b6-89e8-4e5f-b22a-ee4638b068f5")
 		)
@@ -27950,16 +28400,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C157920"
-			(at 337.82 227.33 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Transistor_FET:BSS138")
 		(at 501.65 295.91 90)
@@ -28604,6 +29045,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2937625"
+			(at 318.77 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "73135a97-56aa-4afa-9536-ca9b7f34c2fc")
 		)
@@ -28621,16 +29073,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C2937625"
-			(at 318.77 304.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 170.18 156.21 0)
@@ -29251,6 +29694,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C492403"
+			(at 254 327.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "db65b824-33fc-463b-a169-51119ea12d48")
 		)
@@ -29271,16 +29725,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C492403"
-			(at 254 327.66 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 801.37 186.69 270)
@@ -31223,6 +31668,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2937625"
+			(at 450.85 285.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "95a992e8-563e-4930-baa6-e1e8a4bc31d9")
 		)
@@ -31240,16 +31696,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C2937625"
-			(at 450.85 285.75 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 125.73 69.85 0)
@@ -31912,6 +32359,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2832270"
+			(at 830.58 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "0f6d0b42-2347-4c5c-98a8-f07d04caeb17")
 		)
@@ -31941,16 +32399,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C2832270"
-			(at 830.58 193.04 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 212.09 304.8 0)
@@ -32553,6 +33002,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2683355"
+			(at 772.16 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f458bf1a-3be0-48f6-be61-eec6746e461b")
 		)
@@ -32579,16 +33039,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C2683355"
-			(at 772.16 110.49 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:VCC")
 		(at 236.22 100.33 0)
@@ -32732,6 +33183,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2937625"
+			(at 430.53 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bd9956e0-d2af-40e3-9280-5165ac6a1728")
 		)
@@ -32749,16 +33211,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C2937625"
-			(at 430.53 135.89 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:D_Schottky")
 		(at 170.18 100.33 0)
@@ -33850,6 +34303,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2937625"
+			(at 318.77 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "91505e92-5a4d-4584-a719-7fdca03982cd")
 		)
@@ -33867,16 +34331,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C2937625"
-			(at 318.77 294.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 182.88 125.73 0)
@@ -34367,7 +34822,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:AP63203WU")
+		(lib_id "Regulator_Switching:AP63200WU")
 		(at 203.2 163.83 0)
 		(unit 1)
 		(body_style 1)
@@ -34388,7 +34843,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "AP63203WU"
+		(property "Value" "AP63200WU"
 			(at 205.74 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34421,7 +34876,7 @@
 				)
 			)
 		)
-		(property "Description" "2A, 1.1MHz Buck DC/DC Converter, fixed 3.3V output voltage, TSOT-23-6"
+		(property "Description" "2A, 500kHz Buck DC/DC Converter, adjustable output voltage, TSOT-23-6"
 			(at 203.2 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -34432,7 +34887,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C780769"
+		(property "LCSC" "C2071868"
 			(at 203.2 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -34779,6 +35234,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C492403"
+			(at 254 345.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "a60f7712-b026-45db-b3a0-67f6548d67fc")
 		)
@@ -34799,16 +35265,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C492403"
-			(at 254 345.44 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "ESP32S3:TPS54331DDA")
 		(at 205.74 63.5 0)
@@ -35326,6 +35783,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2683355"
+			(at 769.62 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "6426d383-0a02-4c05-be4a-4d5b4b5ab66f")
 		)
@@ -35352,16 +35820,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C2683355"
-			(at 769.62 66.04 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 801.37 181.61 270)
@@ -35530,83 +35989,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 218.44 166.37 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "84b9c251-cdd1-4dea-b243-0225c8f0259c")
-		(property "Reference" "#PWR0118"
-			(at 218.44 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3_EXT"
-			(at 218.44 169.926 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 218.44 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Rail 3,3 V des connecteurs externes (sortie du buck U8)"
-			(at 218.44 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e15be147-ee79-4e35-bba8-71241760a702")
-		)
-		(instances
-			(project "Beaper-Esp32s3"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0118")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 254 309.88 0)
 		(mirror y)
@@ -35671,6 +36053,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C492403"
+			(at 254 309.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "1d9316e7-eaa4-407d-b902-a475931583a9")
 		)
@@ -35691,16 +36084,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C492403"
-			(at 254 309.88 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 151.13 132.08 0)
@@ -36384,6 +36768,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C160404"
+			(at 254 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "34368925-a94d-4278-ba5a-37f6140aeb00")
 		)
@@ -36404,16 +36799,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C160404"
-			(at 254 292.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 228.6 86.36 0)
@@ -37636,6 +38022,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C160404"
+			(at 389.89 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "b1b81c9a-6b74-4493-9d25-352b4bb29bd9")
 		)
@@ -37656,16 +38053,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C160404"
-			(at 389.89 295.91 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 421.64 121.92 0)
@@ -38363,7 +38751,7 @@
 				)
 			)
 		)
-		(property "Value" "3.3uH"
+		(property "Value" "6.8uH"
 			(at 227.33 158.75 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38406,6 +38794,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C408338"
+			(at 227.33 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4951107d-530e-48cc-973d-18363572e910")
 		)
@@ -38420,16 +38819,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C408336"
-			(at 227.33 161.29 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Transistor_FET:BSS138")
 		(at 718.82 68.58 270)
@@ -39161,6 +39551,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C541851"
+			(at 254 363.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f5d5513a-066d-4da4-94eb-398b31ea46f3")
 		)
@@ -39181,16 +39582,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C541851"
-			(at 254 363.22 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:FerriteBead")
 		(at 396.24 232.41 270)
@@ -40693,6 +41085,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C541849"
+			(at 375.92 388.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fcda8587-a3ec-44c5-b4e7-62657caf6fda")
 		)
@@ -40707,16 +41110,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C541849"
-			(at 375.92 388.62 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x06")
 		(at 337.82 171.45 0)
@@ -40782,6 +41176,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C157920"
+			(at 337.82 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b10288b3-5254-471b-93dd-d631b3e552fa")
 		)
@@ -40808,16 +41213,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C157920"
-			(at 337.82 171.45 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 224.79 304.8 0)
@@ -41839,6 +42235,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 226.06 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c586746e-0cb5-428e-b3b2-e32245333b18")
+		(property "Reference" "#PWR0153"
+			(at 226.06 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3_EXT"
+			(at 226.06 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Rail 3,3 V des connecteurs externes (sortie du buck U8)"
+			(at 226.06 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "711da142-72c1-42c5-a598-ae87cf7effe4")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR0153")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 495.3 203.2 0)
 		(mirror y)
@@ -42229,6 +42702,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C45783"
+			(at 236.22 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "34d381ac-28bf-4f1c-b163-08ee1e0c887c")
 		)
@@ -42243,16 +42727,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C45783"
-			(at 236.22 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 561.34 411.48 0)
@@ -42395,6 +42870,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C541849"
+			(at 375.92 373.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "04751360-78f7-40a6-add3-22b8592744e7")
 		)
@@ -42409,16 +42895,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C541849"
-			(at 375.92 373.38 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 488.95 294.64 0)
@@ -43000,6 +43477,188 @@
 			(project "Beaper-Esp32s3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR089")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 231.14 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d5d86815-f28d-4779-9fee-ae99c7ab3b30")
+		(property "Reference" "C30"
+			(at 233.68 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100pF"
+			(at 233.68 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 231.14 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Condensateur feed-forward FB U8 (C0G)"
+			(at 231.14 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1546"
+			(at 231.14 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "79d6ca1f-c60c-4458-8668-6ab6e83a340a")
+		)
+		(pin "2"
+			(uuid "b13f62cf-32e9-4d70-a96d-4cdb82e57f44")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "C30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 226.06 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d66b46a3-810c-4ad6-a456-c888a715069c")
+		(property "Reference" "R68"
+			(at 228.6 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "31.6k"
+			(at 228.6 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 226.06 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diviseur FB U8 (haut), 1 %"
+			(at 226.06 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25967"
+			(at 226.06 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a11cf163-2e8c-44a5-95cf-12794eb33591")
+		)
+		(pin "1"
+			(uuid "817c8076-1311-4d17-ac87-a2585d9e158c")
+		)
+		(instances
+			(project "Beaper-Esp32s3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R68")
 					(unit 1)
 				)
 			)
@@ -44910,6 +45569,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2937625"
+			(at 430.53 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d7f73c59-9851-4f6f-86e5-2a70e7624972")
 		)
@@ -44927,16 +45597,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C2937625"
-			(at 430.53 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "power:+5V")
 		(at 504.19 118.11 0)
@@ -45330,6 +45991,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C46595973"
+			(at 553.72 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5a4bb5c1-c2b6-4649-8585-9b6de64ffebe")
 		)
@@ -45362,16 +46034,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C46595973"
-			(at 553.72 398.78 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 488.95 317.5 0)
@@ -47270,6 +47933,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C45783"
+			(at 251.46 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9a6e3feb-ca86-4d33-82f6-6cee4b9f2a50")
 		)
@@ -47284,16 +47958,7 @@
 				)
 			)
 		)
-	
-		(property "LCSC" "C45783"
-			(at 251.46 165.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 177.8 62.23 0)

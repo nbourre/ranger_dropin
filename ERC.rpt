@@ -1,25 +1,28 @@
-ERC report (2026-11-28T15:59:02, Encoding UTF8)
+ERC report (2026-12-05T12:31:12, Encoding UTF8)
 Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
 [pin_to_pin]: Les pins de type Bidirectionnel et Power output sont connectées
     ; warning
-    @(6250 mils, 21150 mils): Symbol U6 Pin 1 [SDO/SA0, Bidirectionnel, Ligne]
-    @(39550 mils, 21050 mils): Symbol #PWR0126 Pin 1 [Power output, Ligne]
+    @(6850 mils, 12250 mils): Symbol U6 Pin 1 [SDO/SA0, Bidirectionnel, Ligne]
+    @(12300 mils, 3100 mils): Symbol #PWR0126 Pin 1 [Power output, Ligne]
 [pin_to_pin]: Les pins de type Bidirectionnel et Power output sont connectées
     ; warning
-    @(6250 mils, 21250 mils): Symbol U6 Pin 2 [SDX, Bidirectionnel, Ligne]
-    @(39550 mils, 21050 mils): Symbol #PWR0126 Pin 1 [Power output, Ligne]
+    @(6850 mils, 12350 mils): Symbol U6 Pin 2 [SDX, Bidirectionnel, Ligne]
+    @(12300 mils, 3100 mils): Symbol #PWR0126 Pin 1 [Power output, Ligne]
+[lib_symbol_mismatch]: Le symbole 'AP63200WU' ne correspond pas à la copie en librairie 'Regulator_Switching'
+    ; warning
+    @(8000 mils, 6450 mils): Symbol U8 [AP63200WU]
 [pin_to_pin]: Conflict problem between pins
     ; warning (excluded)
-    @(6250 mils, 21150 mils): Symbol U6 Pin 1 [SDO/SA0, Bidirectionnel, Ligne]
-    @(39550 mils, 21050 mils): Symbol #PWR0126 Pin 1 [Power output, Ligne]
+    @(6850 mils, 12250 mils): Symbol U6 Pin 1 [SDO/SA0, Bidirectionnel, Ligne]
+    @(12300 mils, 3100 mils): Symbol #PWR0126 Pin 1 [Power output, Ligne]
 [pin_to_pin]: Conflict problem between pins
     ; warning (excluded)
-    @(6250 mils, 21250 mils): Symbol U6 Pin 2 [SDX, Bidirectionnel, Ligne]
-    @(39550 mils, 21050 mils): Symbol #PWR0126 Pin 1 [Power output, Ligne]
+    @(6850 mils, 12350 mils): Symbol U6 Pin 2 [SDX, Bidirectionnel, Ligne]
+    @(12300 mils, 3100 mils): Symbol #PWR0126 Pin 1 [Power output, Ligne]
 
- ** ERC messages: 4  Errors 0  Warnings 4
+ ** ERC messages: 5  Errors 0  Warnings 5
 
  ** Ignored checks:
     - Global label only appears once in the schematic

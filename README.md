@@ -142,7 +142,7 @@ Buzzer, temperature sensor, IMU, battery voltage sensing, motors with encoders, 
 - [ ] **Mount the DevKit (U5) on "double" female headers: 2x22 instead of 1x22 per side.** One row receives the DevKit pins, the parallel extra row (wired pin to pin, preferably on the outer side) gives access to every DevKit pin for measurements, jumper wires and other DevKit variants. Likely a custom U5 footprint with two pads per pin number. Check the width (22.86 mm + 2 × 2.54 mm on a 65.5 mm board), the neighbours (J3, J11, the H column) and the height budget under the panel module (about 8.5 mm). Do this first: it makes the next item mostly unnecessary.
 - [ ] **Breakout header for GPIO 35, 36 and 37.** These pins are reserved by the **octal PSRAM** ("R8" variants: N16R8, N8R8), whatever the flash size. They are free on variants without octal PSRAM that share the same footprint (N8R2 with quad PSRAM, N8 / N4 without PSRAM), so a 1x03 header would only be useful with one of those (to be confirmed against the Espressif module datasheet). Label it on the silkscreen ("without octal PSRAM only") and update the GPIO table if used.
 - [ ] Confirm the OLED module pinout (J11 is an assumed order).
-- [x] LCSC references for the new parts (connectors, U7, R37 to R39, C12) — see Section 6 for JLCPCB additions, replacements and `U8` stock note.
+- [x] LCSC references for the new parts (connectors, U7, R37 to R39, C12) — see Section 6 for JLCPCB additions, replacements and Basic/Preferred optimizations.
 - [ ] Line-follower I2C module (home-made, Adafruit ATtiny1616 with seesaw, address 0x49) on a Qwiic connector. Source: `nbourre/LyneTracker` (target ATmega2560; porting only needs the I2C pins GPIO 8/9, 3.3 V). Check pull-ups and supply at 3.3 V.
 - [ ] **Makeblock mounting holes:** nominally 8 mm pitch, M4; measure on a real beam.
 
@@ -150,15 +150,21 @@ Buzzer, temperature sensor, IMU, battery voltage sensing, motors with encoders, 
 
 ## 6. JLCPCB / LCSC Parts, Replacements and PCBA Exports
 
-### Stock & BOM Replacements (2026-12-04)
+### Stock, Adjustable Buck Migration & Basic/Preferred Optimizations (2026-12-04 → 2026-12-08)
 
-The following components in `Beaper-Esp32s3.kicad_sch` were updated to match active JLCPCB/LCSC stock and valid physical footprints:
+The following components in `Beaper-Esp32s3.kicad_sch` were updated to resolve JLCPCB stock shortages, switch `U8` to an adjustable 500 kHz buck converter with external feedback (`R68`, `R69`, `C30`), and eliminate unnecessary Extended feeder fees where exact **Basic** / **Preferred** equivalents exist:
 
-| Ref | Component | Previous | Replacement (LCSC) | MPN / Specs | Reason |
+| Ref | Component | Previous | Current (LCSC) | MPN / Specs / Tier | Reason |
 |---|---|---|---|---|---|
-| **`R40`** | 28.7 kΩ 0603 1% | `C2111508` (`ERJ-S03F2872V`) | **`C22928`** | Uni-Royal `0603WAF2872T5E` (28.7 kΩ ±1%, 100 mW, 0603) | Original part out of stock on JLCPCB |
-| **`F8`** | 1.1 A PTC 1206 | `C7542962` | **`C49318383`** | YTL `1206L110/30V` (1.1 A hold, 30 V max, 1206) | Original LCSC code unmatched on JLCPCB |
-| **`L2`** | Buck inductor (`U8`) | `3.9uH` (`L_Sunlord_MWSA0412S`, no LCSC) | **`C408336`** (`3.3uH`) | Sunlord `MWSA0402S-3R3MT` (3.3 µH, 4.4×4.2×2.0 mm, $I_{\text{sat}} \approx 3.5\text{ A}$, $\text{DCR}_{\max} = 87\text{ m}\Omega$) | `MWSA0412S` has no 3.9 µH variant; `MWSA0402S-3R3MT` fits the exact same 4.4×4.2 mm pads and meets the `AP63203WU` datasheet specs ($2.2\text{–}10\ \mu\text{H}$, $I_{\text{sat}} \ge 2.7\text{ A}$, $\text{DCR} < 100\text{ m}\Omega$) |
+| **`U8`** | 3.3 V Buck (TSOT-23-6) | `AP63203WU` (`C780769`, out of stock) → `AP63200WU` (`C2071868`, stock = 2) | **`C2158003`** (`AP63301WU`) | Diodes `AP63301WU-7` (3 A, 500 kHz, 3.8–32 V, 0.8 V adj., forced PWM, TSOT-23-6 — Extended) | 100% pin-compatible drop-in for `AP63200WU`, higher current rating (3 A, 75/40 mΩ FETs), >3,300 in live JLCPCB stock |
+| **`L2`** | Buck inductor (`U8`) | `3.9uH` (none) → `3.3uH` (`C408336`, for 1.1 MHz) | **`C408338`** (`6.8uH`) | Sunlord `MWSA0402S-6R8MT` (6.8 µH, 4.4×4.2×2.0 mm, $I_{\text{sat}} = 2.5\text{ A}$, $\text{DCR} = 175\text{ m}\Omega$ — Extended) | Matches 500 kHz `AP63200`/`AP63301` datasheet recommendation for 3.3 V output; same 4.4×4.2 mm pads as `MWSA0412S` |
+| **`R68`** | `U8` FB top resistor | *(added as `31.6k` `C25967`, Extended)* | **`C25819`** (`47k`) | Uni-Royal `0603WAF4702T5E` (47 kΩ ±1%, 0603 — **Basic**) | Paired with `R69 = 15k` gives $V_{\text{out}} = 0.800 \times (1 + 47/15) = \mathbf{3.307\text{ V}}$ (+0.20%) using 100% Basic parts (-$3 fee) |
+| **`R69`** | `U8` FB bottom resistor | *(added as `10k` `C25804`, Basic)* | **`C22809`** (`15k`) | Uni-Royal `0603WAF1502T5E` (15 kΩ ±1%, 0603 — **Basic**) | Paired with `R68 = 47k` for 3.307 V output |
+| **`C30`** | `U8` FB feed-forward cap | *(added)* | **`C1546`** (`100pF`) | FH `0402CG101J500NT` (100 pF 50 V C0G ±5%, 0402 — **Basic**) | In parallel with `R68` (`+3V3_EXT` ↔ `/BUCK_FB`) per datasheet |
+| **`R11`, `R12`** | 150 Ω 0603 | `C25208` (5%, Extended) | **`C22808`** | Uni-Royal `0603WAF1500T5E` (150 Ω ±1%, 0603 — **Basic**) | Exact drop-in, tighter tolerance, **Basic** (-$3 fee) |
+| **`D14`** | `SMAJ10CA` TVS (SMA) | `C173504` (Extended) | **`C19077530`** | `SMAJ10CA` (10 V, 400 W bidirectional, SMA — **Preferred**) | Exact drop-in, **Preferred** ($0 fee in Economic PCBA, -$3) |
+| **`R40`** | 28.7 kΩ 0603 1% | `C2111508` (`ERJ-S03F2872V`) | **`C22928`** | Uni-Royal `0603WAF2872T5E` (28.7 kΩ ±1%, 100 mW, 0603 — Extended) | Original part out of stock on JLCPCB |
+| **`F8`** | 1.1 A PTC 1206 | `C7542962` | **`C49318383`** | YTL `1206L110/30V` (1.1 A hold, 30 V max, 1206 — Extended) | Original LCSC code unmatched on JLCPCB |
 
 ### Added Missing LCSC References
 
@@ -176,19 +182,15 @@ The following components in `Beaper-Esp32s3.kicad_sch` were updated to match act
   - `J3` (1×8 female 2.54 mm) → **`C46595973`** (XFCN `PM254V-11-08-H85`).
   - `J5`, `J6`, `J7` (RJ25 6P6C horizontal) → **`C2683355`** (Kinghelm `KH-9801-6P6C`; Amphenol `54601-906WPLF` is not stocked for JLCPCB PCBA — **verify mechanical peg/pin alignment** against the `Amphenol_54601-x06` footprint before ordering THT assembly).
 
-### Known Stock Issue & Excluded Parts
+### Excluded Parts
 
-- **`U8` (`AP63203WU-7`, `C780769`) — kept as-is (shortage on JLCPCB):** both `AP63203WU-7` (`C780769`) and its automotive-grade drop-in `AP63203QWU-7` (`C5248536`) are in shortage on JLCPCB. No other manufacturer offers a pin-compatible fixed-3.3 V TSOT-23-6 buck (`1=FB, 2=EN, 3=IN, 4=GND, 5=SW, 6=BST`). Options:
-  1. Order `C780769` through JLCPCB **Global Sourcing / Pre-order** (no PCB change), or hand-solder `U8`.
-  2. In a future revision, switch to the adjustable **`AP63200WU-7` (`C2071868`)** (same pinout/package, widely stocked) by adding a two-resistor 0603 feedback divider on `FB`.
 - **`J17`, `J18` (`PinSocket_2x22_P2.54mm_Vertical`):** excluded from JLCPCB assembly (no standard square-pin 2×22 vertical socket in JLCPCB PCBA stock; stocked 2×22 parts are round-hole/machined and incompatible with DevKitC square pins) — hand-solder.
 - **`U5` (`ESP32-S3-DevKitC-1-N16R8`):** set to `in_bom = no` (plug-in module, off-board).
 
-### JLCPCB Assembly Packages
+### JLCPCB Assembly Package (SMT + THT)
 
-Two ready-to-upload packages (all parts on **Top Side**, BOMs strictly grouped by `LCSC Part #` so JLCPCB does not uncheck duplicate-LCSC rows with differing labels such as `4k7`/`4.7k`, `470uF`/`470uF/16V`, or `Vin`/`LED`):
+Standardized on full **SMT + THT** assembly (~$8/board difference vs SMT-only, not worth hand-soldering 20 THT parts). All parts are on **Top Side**, all 62 unique LCSC parts were verified in live JLCPCB stock on 2026-12-08, and the BOM is strictly grouped by `LCSC Part #` so JLCPCB does not uncheck duplicate-LCSC rows with differing labels (`4k7`/`4.7k`, `470uF`/`470uF/16V`, `Vin`/`LED`, etc.):
 
-- **`jlcpcb/v1_smt_only/`** — **119 SMD parts** (49 unique LCSC lines, 0 THT parts): `Beaper-Esp32s3_Gerbers.zip`, `BOM_SMT_only.csv`, `CPL_SMT_only.csv`.
-- **`jlcpcb/v2_smt_et_tht/`** — **139 parts** (119 SMD + 20 THT, 59 unique LCSC lines; excludes `J17`, `J18`, `U5`): `Beaper-Esp32s3_Gerbers.zip`, `BOM_SMT_THT.csv`, `CPL_SMT_THT.csv`.
+- **`jlcpcb/v2_smt_et_tht/`** — **142 parts** (122 SMD + 20 THT, 62 unique LCSC lines; excludes `J17`, `J18`, `U5`): `Beaper-Esp32s3_Gerbers.zip`, `BOM_SMT_THT.csv`, `CPL_SMT_THT.csv`.
 
 > Note: after pulling schematic `LCSC` changes into KiCad, press **F8 (Update PCB from Schematic)** in PCBNew to keep `Beaper-Esp32s3.kicad_pcb` synchronized with `Beaper-Esp32s3.kicad_sch`.

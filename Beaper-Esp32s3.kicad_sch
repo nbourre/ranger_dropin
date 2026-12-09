@@ -27455,7 +27455,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "15k"
 			(at 228.6 180.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27487,7 +27487,7 @@
 				)
 			)
 		)
-		(property "Description" "Diviseur FB U8 (bas), 1 %"
+		(property "Description" "Diviseur FB U8 (bas), 1 % (Basic)"
 			(at 226.06 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -27498,7 +27498,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C22809"
 			(at 226.06 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -31032,7 +31032,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C173504"
+		(property "LCSC" "C19077530"
 			(at 189.23 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -34843,7 +34843,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "AP63200WU"
+		(property "Value" "AP63301WU"
 			(at 205.74 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34876,7 +34876,7 @@
 				)
 			)
 		)
-		(property "Description" "2A, 500kHz Buck DC/DC Converter, adjustable output voltage, TSOT-23-6"
+		(property "Description" "3A, 500kHz Buck DC/DC Converter, adjustable output voltage (PWM), TSOT-23-6"
 			(at 203.2 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -34887,7 +34887,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2071868"
+		(property "LCSC" "C2158003"
 			(at 203.2 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -38446,7 +38446,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25208"
+		(property "LCSC" "C22808"
 			(at 340.36 292.1 0)
 			(hide yes)
 			(show_name no)
@@ -43595,7 +43595,7 @@
 				)
 			)
 		)
-		(property "Value" "31.6k"
+		(property "Value" "47k"
 			(at 228.6 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43627,7 +43627,7 @@
 				)
 			)
 		)
-		(property "Description" "Diviseur FB U8 (haut), 1 %"
+		(property "Description" "Diviseur FB U8 (haut), 1 % (Basic)"
 			(at 226.06 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -43638,7 +43638,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25967"
+		(property "LCSC" "C25819"
 			(at 226.06 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -43729,7 +43729,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25208"
+		(property "LCSC" "C22808"
 			(at 340.36 302.26 0)
 			(hide yes)
 			(show_name no)

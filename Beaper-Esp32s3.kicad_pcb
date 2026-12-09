@@ -99,8 +99,8 @@
 		(filling no)
 		(grid_origin 68.25 138.1)
 		(pcbplotparams
-			(layerselection 0x00000000_00000000_55555555_575555ff)
-			(plot_on_all_layers_selection 0x00000000_00000000_00000000_02000000)
+			(layerselection 0x00000000_00000000_55555555_575575ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
 			(usegerberextensions no)
 			(usegerberattributes yes)
@@ -16827,7 +16827,7 @@
 				)
 			)
 		)
-		(property "Value" "6.8uH"
+		(property "Value" "4.7uH"
 			(at 0 3.05 180)
 			(layer "F.Fab")
 			(uuid "9cc90731-c669-40fd-ac07-291cfffba6f7")
@@ -16849,7 +16849,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductance de puissance blindee, Isat >= 2,5 A"
+		(property "Description" "Inductance de puissance blindee, Isat >= 2,4 A (3 A typ.)"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -16872,7 +16872,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C408338"
+		(property "LCSC" "C408337"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37982,7 +37982,7 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text_box "NOTES - BEAPER ESP32-S3 (mBot Ranger)\n\nTENSIONS\n Entrée J1 : batterie 7,2 V NiMH - 10 V MAX\n VCC = tension batterie : moteurs (U3) et J12.1\n +5V : buck U1 TPS54331 (3 A max)\n +3V3_EXT : buck U8 AP63203 (2 A max)\n +3V3 : régulateur du DevKit\n\nFUSIBLES\n F1  4 A temporisé : entrée batterie J1 (tout le robot)\n F3  1 A PTC : Moteur 1 (M1)\n F5  1 A PTC : Moteur 2 (M2)\n F7  1,5 A PTC : +5V servos H7 (servo 3), H8 (servo 4)\n F8  1,1 A PTC : +5V_EXT ports RJ25 J5/J6/J7, J12.7\n F9  1 A PTC : VCC_EXT Panel Module J12.1\n\nCONNECTEURS\n J1 : batterie (centre = +)\n M1 / M2 : Moteur 1 / Moteur 2 + encodeurs\n J5 / J6 / J7 : ports RJ25 A / B / C (5 V, I2C, S1/S2)\n J12 : Panel Module Auriga (RGB, lumière, bouton KEY)\n J13 / J14 : supports GND du Panel Module\n H7 / H8 : servos 3 / 4 (A6 / A7)\n H1 : A4 (SDA)    H4 : A5 (SCL)\n J9 / J15 / J16 : I2C (GND 3V3 SCL SDA)\n J11 : écran OLED I2C    J10 : VL53L1X\n J4 : QWIIC (+3V3 DevKit)    J8 : QWIIC (+3V3_EXT)\n J3 : TFT / SPI\n J17 / J18 : DevKit ESP32-S3\n JP1 : pull-ups I2C RJ25 (1-2 = 3V3, 2-3 = 5V)\n SW1 : RESET"
+	(gr_text_box "NOTES - BEAPER ESP32-S3 (mBot Ranger)\n\nTENSIONS\n Entrée J1 : batterie 7,2 V NiMH - 10 V MAX\n VCC = tension batterie : moteurs (U3) et J12.1\n +5V : buck U1 TPS54331 (3 A max)\n +3V3_EXT : buck U8 AP63301 (2 A MAX, limité par L2)\n +3V3 : régulateur du DevKit\n\nFUSIBLES\n F1  4 A temporisé : entrée batterie J1 (tout le robot)\n F3  1 A PTC : Moteur 1 (M1)\n F5  1 A PTC : Moteur 2 (M2)\n F7  1,5 A PTC : +5V servos H7 (servo 3), H8 (servo 4)\n F8  1,1 A PTC : +5V_EXT ports RJ25 J5/J6/J7, J12.7\n F9  1 A PTC : VCC_EXT Panel Module J12.1\n\nCONNECTEURS\n J1 : batterie (centre = +)\n M1 / M2 : Moteur 1 / Moteur 2 + encodeurs\n J5 / J6 / J7 : ports RJ25 A / B / C (5 V, I2C, S1/S2)\n J12 : Panel Module Auriga (RGB, lumière, bouton KEY)\n J13 / J14 : supports GND du Panel Module\n H7 / H8 : servos 3 / 4 (A6 / A7)\n H1 : A4 (SDA)    H4 : A5 (SCL)\n J9 / J15 / J16 : I2C (GND 3V3 SCL SDA)\n J11 : écran OLED I2C    J10 : VL53L1X\n J4 : QWIIC (+3V3 DevKit)    J8 : QWIIC (+3V3_EXT)\n J3 : TFT / SPI\n J17 / J18 : DevKit ESP32-S3\n JP1 : pull-ups I2C RJ25 (1-2 = 3V3, 2-3 = 5V)\n SW1 : RESET"
 		(start 14.44 117.9)
 		(end 79.16 202.21)
 		(margins 1 1 1 1)
@@ -38027,7 +38027,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "130.1500 mm"
+		(gr_text "130,1500 mm"
 			(at 176.14 98.795 90)
 			(layer "Dwgs.User")
 			(uuid "14abeda2-2c48-4608-8a6a-fd68a325b5dd")
@@ -38064,7 +38064,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "9.3700 mm"
+		(gr_text "9,3700 mm"
 			(at 172.61 38.395 90)
 			(layer "Dwgs.User")
 			(uuid "14b89a29-a552-49b1-b56a-366cbb5ec145")
@@ -38101,7 +38101,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "43.3200 mm"
+		(gr_text "43,3200 mm"
 			(at 91.47 142.21 90)
 			(layer "Dwgs.User")
 			(uuid "2b31395b-4cae-4f26-9d48-ed43ca117d7c")
@@ -38138,7 +38138,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "43.7800 mm"
+		(gr_text "43,7800 mm"
 			(at 86.83 122.49 90)
 			(layer "Dwgs.User")
 			(uuid "54be0b87-ce50-4116-b04d-974b643ef31b")
@@ -38175,7 +38175,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "32.4400 mm"
+		(gr_text "32,4400 mm"
 			(at 151.18 25.2 0)
 			(layer "Dwgs.User")
 			(uuid "7e873781-9f35-45b5-b12b-4b3b98171638")
@@ -38212,7 +38212,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "45.5300 mm"
+		(gr_text "45,5300 mm"
 			(at 128.965 178.12 0)
 			(layer "Dwgs.User")
 			(uuid "8da40b0c-54a3-466f-b30a-171d35b7c0c3")
@@ -38249,7 +38249,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "31.7600 mm"
+		(gr_text "31,7600 mm"
 			(at 133.05 170.85 0)
 			(layer "Dwgs.User")
 			(uuid "c4595b56-8721-4e8e-8bfb-87e0092e7849")
@@ -38286,7 +38286,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "71.9900 mm"
+		(gr_text "71,9900 mm"
 			(at 131.49 190.03 0)
 			(layer "Dwgs.User")
 			(uuid "c4e35c92-0747-4432-b5d8-3ae1c6cac45b")

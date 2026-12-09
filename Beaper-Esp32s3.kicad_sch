@@ -14863,7 +14863,7 @@
 		)
 		(uuid "e804b1ec-1f2f-4385-b4b2-43c37f8fc512")
 	)
-	(text_box "NOTES IMPORTANTES\n1. Entrée J1 : batterie 7,2 V NiMH, 10 V MAX. Le TVS D14 (SMAJ10CA) conduit dès 11,1 V :\n    un adaptateur 12 V le ferait chauffer jusqu'à ce que F1 (4 A) saute. F1 protège aussi le régulateur 5 V.\n2. Alimentation par USB seul : ne pas faire fonctionner les servos ni les moteurs (le 5 V USB passe par\n    la diode 1N5819 1 A du DevKit). Toujours brancher la batterie pour les servos et les moteurs.\n3. Convertisseurs de niveau bidirectionnels (PA_S1, PA_S2, PB_S1, PB_S2, D14, D10) : GPIO en open-drain.\n4. RN1/RN2 : pull-downs qui gardent les entrées de U2 basses pendant le reset et le flash\n    (GPIO15-18 sans pull au reset : les moteurs et servos ne doivent pas bouger).\n5. IMU_INT1 (U6 LSM6DSO, INT1) -> GPIO46 : entrée avec interruption (front montant) ou entrée flottante.\n    Jamais en sortie ni avec pull-up : INT1 haut à la mise sous tension désactive l'I2C du LSM6DSO.\n    GPIO46 est une broche de strapping (INT1 bas pendant un reset). INT2 non connecté (INT2_on_INT1, CTRL4_C).\n    LSM6DSO : adresse I2C 0x6A, WHO_AM_I = 0x6C.\n6. J17 / J18 : rangée intérieure = DevKit (U5), rangée extérieure = fils Dupont ; les 2 broches d'une paire sont sur le même net.\n7. JP1 : 1-2 = pull-ups 3V3, 2-3 = pull-ups 5V (bus I2C des ports RJ25)."
+	(text_box "NOTES IMPORTANTES\n1. Entrée J1 : batterie 7,2 V NiMH, 10 V MAX. Le TVS D14 (SMAJ10CA) conduit dès 11,1 V :\n    un adaptateur 12 V le ferait chauffer jusqu'à ce que F1 (4 A) saute. F1 protège aussi le régulateur 5 V.\n2. Alimentation par USB seul : ne pas faire fonctionner les servos ni les moteurs (le 5 V USB passe par\n    la diode 1N5819 1 A du DevKit). Toujours brancher la batterie pour les servos et les moteurs.\n3. Convertisseurs de niveau bidirectionnels (PA_S1, PA_S2, PB_S1, PB_S2, D14, D10) : GPIO en open-drain.\n4. RN1/RN2 : pull-downs qui gardent les entrées de U2 basses pendant le reset et le flash\n    (GPIO15-18 sans pull au reset : les moteurs et servos ne doivent pas bouger).\n5. IMU_INT1 (U6 LSM6DSO, INT1) -> GPIO46 : entrée avec interruption (front montant) ou entrée flottante.\n    Jamais en sortie ni avec pull-up : INT1 haut à la mise sous tension désactive l'I2C du LSM6DSO.\n    GPIO46 est une broche de strapping (INT1 bas pendant un reset). INT2 non connecté (INT2_on_INT1, CTRL4_C).\n    LSM6DSO : adresse I2C 0x6A, WHO_AM_I = 0x6C.\n6. J17 / J18 : rangée intérieure = DevKit (U5), rangée extérieure = fils Dupont ; les 2 broches d'une paire sont sur le même net.\n7. JP1 : 1-2 = pull-ups 3V3, 2-3 = pull-ups 5V (bus I2C des ports RJ25).\n8. +3V3_EXT (buck U8 AP63301 + L2 4,7 µH) : 2 A MAX. U8 supporte 3 A, mais L2 sature au-delà (Isat garanti 2,4 A)."
 		(exclude_from_sim no)
 		(at 36.83 414.02 0)
 		(size 350.52 101.6)
@@ -38751,7 +38751,7 @@
 				)
 			)
 		)
-		(property "Value" "6.8uH"
+		(property "Value" "4.7uH"
 			(at 227.33 158.75 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38783,7 +38783,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductance de puissance blindee, Isat >= 2,5 A"
+		(property "Description" "Inductance de puissance blindee, Isat >= 2,4 A (3 A typ.)"
 			(at 227.33 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -38794,7 +38794,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C408338"
+		(property "LCSC" "C408337"
 			(at 227.33 161.29 0)
 			(hide yes)
 			(show_name no)
